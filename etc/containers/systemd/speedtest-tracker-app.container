@@ -3,7 +3,7 @@ Description=Speedtest Tracker App
 RequiresMountsFor=/var/lib/speedtest-tracker
 
 [Container]
-Image=ghcr.io/linuxserver/speedtest-tracker:1.15.1
+Image=ghcr.io/linuxserver/speedtest-tracker:1.15.2
 AutoUpdate=registry
 
 Label='wud.tag.include=^\\d+\\.\\d+\\.\\d+$$'
