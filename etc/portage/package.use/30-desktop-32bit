@@ -35,6 +35,7 @@ app-emulation/wine-gecko ABI_X86: 32
 dev-util/mingw64-toolchain ABI_X86: 32
 
 # mangohud and its 32 bit deps
+dev-cpp/yaml-cpp ABI_X86: 32
 dev-util/glslang ABI_X86: 32
 games-util/mangohud ABI_X86: 32
 sys-apps/dbus ABI_X86: 32
