@@ -467,6 +467,10 @@ function brc_build_env_setup() {
             : "${SCCACHE_CACHE_SIZE:="75G"}"
             : "${SCCACHE_DIRECT:="true"}"
 
+            # state tracker for pre_src_compile hook
+            # shellcheck disable=SC2034
+            BRC_SCCACHE_ENABLED=true
+
             export SCCACHE_IDLE_TIMEOUT SCCACHE_MAX_FRAME_LENGTH SCCACHE_DIR SCCACHE_CACHE_SIZE SCCACHE_DIRECT
 
             einfo "sccache enabled with the following parameters:"
@@ -564,6 +568,15 @@ function brc_build_env_setup() {
         export WAF_VERBOSE="OFF"
     fi
     unset BUILD_VERBOSE
+}
+
+# pre_src_compile() hook to add
+# S to SCCACHE_BASEDIRS
+function brc_sccache_dynamic_basedirs() {
+    if brc_truthy BRC_SCCACHE_ENABLED; then
+        export SCCACHE_BASEDIRS="${SCCACHE_BASEDIRS:+"${SCCACHE_BASEDIRS}:"}${S}"
+        einfo "SCCACHE_BASEDIRS: ${SCCACHE_BASEDIRS}"
+    fi
 }
 
 # prettify ninja build output

@@ -16,3 +16,8 @@ function post_src_configure() {
     # prettify ninja output
     brc_prettify_ninja
 }
+
+function pre_src_compile() {
+	# add S to SCCACHE_BASEDIRS
+	brc_sccache_dynamic_basedirs
+}
