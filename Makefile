@@ -15,7 +15,8 @@ BINPKG_BUILD_HOST ?= no
 install: $(PATCHES)
 ifeq ($(SERVER),yes)
 	install -Dm644 -t $(DESTDIR)/etc/containers \
-		etc/containers/containers.conf
+		etc/containers/containers.conf \
+		etc/containers/storage.conf
 
 	install -Dm644 -t $(DESTDIR)/etc/containers/systemd \
 		etc/containers/systemd/authentik-ldap-outpost.container \
