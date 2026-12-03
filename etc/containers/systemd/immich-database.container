@@ -21,12 +21,7 @@ EnvironmentFile=/var/lib/immich/immich-database.env
 # know bcachefs so we need to ignore the check for now
 Environment=IGNORE_DATABASE_FSTYPE=true
 
-# volumes
-# In 18+ this moved from /var/lib/postgresql/data -> /var/lib/postgresql/MAJOR/docker
-# https://github.com/docker-library/postgres/pull/1259
-# recommendation is to just mount /var/lib/postgresql
-# look at PGDATA env var for the actual dir used
-Volume=/var/lib/immich/database:/var/lib/postgresql:idmap
+Volume=/var/lib/immich/database:/var/lib/postgresql/data:idmap
 
 HealthCmd=pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
 Notify=healthy
