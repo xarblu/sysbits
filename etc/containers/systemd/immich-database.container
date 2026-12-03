@@ -3,7 +3,7 @@ Description=Immich PostgreSQL
 RequiresMountsFor=/var/lib/immich
 
 [Container]
-Image=ghcr.io/immich-app/postgres:19-vectorchord1.5.0-upgrade
+Image=ghcr.io/immich-app/postgres:19-vectorchord1.5.0
 AutoUpdate=registry
 
 Label='wud.tag.include=^\\d+-vectorchord\\d+\\.\\d+\\.\\d+$$'
