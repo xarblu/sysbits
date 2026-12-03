@@ -10,6 +10,7 @@ kde-plasma/plasma-login-manager
 
 ## Misc Apps
 app-admin/bitwarden-desktop-bin
+dev-games/aseprite
 mail-client/thunderbird
 media-gfx/krita
 media-video/jellyfin-mpv-shim
