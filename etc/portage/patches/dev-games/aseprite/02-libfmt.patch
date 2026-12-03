@@ -24,3 +24,42 @@ index b76b44b..214e5fe 100644
  namespace app {
  
  class SetColorSelectorCommand : public Command {
+diff --git a/src/app/i18n/strings.cpp b/src/app/i18n/strings.cpp
+index 59aab94..08fd083 100644
+--- a/src/app/i18n/strings.cpp
++++ b/src/app/i18n/strings.cpp
+@@ -23,6 +23,8 @@
+ 
+ #include <algorithm>
+ 
++#include <fmt/format.h>
++
+ namespace app {
+ 
+ static Strings* singleton = nullptr;
+diff --git a/src/app/ui/palettes_listbox.cpp b/src/app/ui/palettes_listbox.cpp
+index e40f9fb..196e4e2 100644
+--- a/src/app/ui/palettes_listbox.cpp
++++ b/src/app/ui/palettes_listbox.cpp
+@@ -35,6 +35,8 @@
+ #include "ui/size_hint_event.h"
+ #include "ui/tooltips.h"
+ 
++#include <fmt/format.h>
++
+ namespace app {
+ 
+ using namespace ui;
+diff --git a/src/app/ui/resources_listbox.cpp b/src/app/ui/resources_listbox.cpp
+index 318d8ce..d832271 100644
+--- a/src/app/ui/resources_listbox.cpp
++++ b/src/app/ui/resources_listbox.cpp
+@@ -21,6 +21,8 @@
+ #include "ui/size_hint_event.h"
+ #include "ui/view.h"
+ 
++#include <fmt/format.h>
++
+ namespace app {
+ 
+ using namespace ui;
