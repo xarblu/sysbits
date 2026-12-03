@@ -1,0 +1,12 @@
+diff --git a/src/flic/decoder.cpp b/src/flic/decoder.cpp
+index 6db46ba..7134b0b 100644
+--- a/src/flic/decoder.cpp
++++ b/src/flic/decoder.cpp
+@@ -8,6 +8,7 @@
+ #include "flic.h"
+ #include "flic_details.h"
+ 
++#include <algorithm>
+ #include <limits>
+ 
+ #undef assert
