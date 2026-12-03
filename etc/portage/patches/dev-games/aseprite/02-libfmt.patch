@@ -1,0 +1,26 @@
+diff --git a/src/app/commands/cmd_run_command.cpp b/src/app/commands/cmd_run_command.cpp
+index 894732c..3a07924 100644
+--- a/src/app/commands/cmd_run_command.cpp
++++ b/src/app/commands/cmd_run_command.cpp
+@@ -39,6 +39,8 @@
+ 
+ #include <cmath>
+ 
++#include <fmt/format.h>
++
+ namespace app {
+ 
+ using namespace ui;
+diff --git a/src/app/commands/cmd_set_color_selector.cpp b/src/app/commands/cmd_set_color_selector.cpp
+index b76b44b..214e5fe 100644
+--- a/src/app/commands/cmd_set_color_selector.cpp
++++ b/src/app/commands/cmd_set_color_selector.cpp
+@@ -16,6 +16,8 @@
+ #include "app/i18n/strings.h"
+ #include "app/ui/color_bar.h"
+ 
++#include <fmt/format.h>
++
+ namespace app {
+ 
+ class SetColorSelectorCommand : public Command {
