@@ -4,6 +4,7 @@ sys-kernel/cachyos-settings::CachyOS-kernels
 sys-process/uksmd::CachyOS-kernels
 
 app-misc/rmtrash::gentoo-zh
+sys-apps/bootvine::gentoo-zh
 sys-apps/pnpm::gentoo-zh
 sys-boot/ventoy-bin::gentoo-zh
 x11-misc/sddm::gentoo-zh
