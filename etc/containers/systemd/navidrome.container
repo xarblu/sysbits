@@ -3,7 +3,7 @@ Description=Navidrome Music Server
 RequiresMountsFor=/var/lib/navidrome /var/media
 
 [Container]
-Image=ghcr.io/navidrome/navidrome:0.64.2
+Image=ghcr.io/navidrome/navidrome:0.65.0
 AutoUpdate=registry
 
 Label='wud.tag.include=^\\d+\\.\\d+\\.\\d+$$'
