@@ -112,7 +112,8 @@ endif
 
 	install -Dm644 -t $(DESTDIR)/etc/dracut.conf.d \
 		etc/dracut.conf.d/00-defaults.conf \
-		etc/dracut.conf.d/10-compress.conf
+		etc/dracut.conf.d/10-compress.conf \
+		etc/dracut.conf.d/20-bootvine.conf
 
 	# Kernel Config Specs
 	install -Dm644 -t $(DESTDIR)/etc/kernel/config.d \

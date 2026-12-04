@@ -94,6 +94,7 @@ sys-kernel/linux-firmware
 sys-kernel/scx
 
 # System tools/services
+sys-apps/bootvine
 sys-apps/dbus-broker
 sys-apps/fwupd
 sys-apps/tuned
