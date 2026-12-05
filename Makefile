@@ -387,33 +387,45 @@ endif
 		usr/lib/systemd/system/nextcloud-background.timer \
 		usr/lib/systemd/system/var-tmp-portage.mount
 
-	# static units as relative symlink in /usr/lib
-	# (preset expects an install target)
+	# static units, relative symlink in /usr/lib
 	install -d $(DESTDIR)/usr/lib/systemd/system/local-fs.target.wants
 	ln -sf -t $(DESTDIR)/usr/lib/systemd/system/local-fs.target.wants \
 		../var-tmp-portage.mount
 
-	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system-preset \
-		usr/lib/systemd/system-preset/10-base.preset
+	# units with install target, absolute symlink in /etc
+	install -d $(DESTDIR)/etc/systemd/system/sysinit.target.wants
+	ln -sf -t $(DESTDIR)/etc/systemd/system/sysinit.target.wants \
+		/usr/lib/systemd/system/bootvine.service
 
-	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/user-preset \
-		usr/lib/systemd/user-preset/10-base.preset
+	install -d $(DESTDIR)/etc/systemd/system/shutdown.target.wants
+	ln -sf -t $(DESTDIR)/etc/systemd/system/shutdown.target.wants \
+		/usr/lib/systemd/system/bootvine-shutdown.service
+
+	install -d $(DESTDIR)/etc/systemd/system
+	ln -sf /usr/lib/systemd/system/dbus-broker.service \
+		$(DESTDIR)/etc/systemd/system/dbus.service
+
+	install -d $(DESTDIR)/etc/systemd/user
+	ln -sf /usr/lib/systemd/user/dbus-broker.service \
+		$(DESTDIR)/etc/systemd/user/dbus.service
 
 ifeq ($(DESKTOP),yes)
 	# plasma-login-manager default
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system/plasmalogin.service.d \
 		usr/lib/systemd/system/plasmalogin.service.d/10-kmscon.conf
 
-	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system-preset \
-		usr/lib/systemd/system-preset/10-desktop.preset
+	install -d $(DESTDIR)/etc/systemd/system
+	ln -sf /usr/lib/systemd/system/plasmalogin.service \
+		$(DESTDIR)/etc/systemd/system/display-manager.service
 endif
 
 ifeq ($(SERVER),yes)
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system/podman-auto-update.timer.d \
 		usr/lib/systemd/system/podman-auto-update.timer.d/20-schedule.conf
 
-	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system-preset \
-		usr/lib/systemd/system-preset/10-server.preset
+	install -d $(DESTDIR)/etc/systemd/system/timers.target.wants
+	ln -sf -t $(DESTDIR)/etc/systemd/system/timers.target.wants \
+		/usr/lib/systemd/system/podman-auto-update.timer
 endif
 
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system.conf.d \

@@ -1,8 +1,0 @@
-# base preset from app-misc/sysbits
-
-# bootvine
-enable bootvine.service
-enable bootvine-shutdown.service
-
-# dbus broker
-enable dbus-broker.service
