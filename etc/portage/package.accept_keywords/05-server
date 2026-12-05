@@ -41,6 +41,7 @@ app-admin/sudo-rs ~amd64
 app-misc/e6sync ~amd64
 app-misc/fclones ~amd64
 net-proxy/traccar-owntracks-proxy ~amd64
+sys-apps/bootvine ~amd64
 sys-apps/dool ~amd64
 sys-apps/kmscon ~amd64
 sys-fs/nasty-top ~amd64
