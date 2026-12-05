@@ -1,0 +1,4 @@
+# server preset from app-misc/sysbits
+
+# podman
+enable podman-auto-update.timer

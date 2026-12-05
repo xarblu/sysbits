@@ -1,0 +1,4 @@
+# desktop preset from app-misc/sysbits
+
+# plasma login manager
+enable plasmalogin.service
