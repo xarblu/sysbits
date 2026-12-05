@@ -389,15 +389,15 @@ endif
 
 	install -d $(DESTDIR)/usr/lib/systemd/system/sysinit.target.wants
 	ln -sf -t $(DESTDIR)/usr/lib/systemd/system/sysinit.target.wants \
-		/usr/lib/systemd/system/bootvine.service
+		../bootvine.service
 
 	install -d $(DESTDIR)/usr/lib/systemd/system/local-fs.target.wants
 	ln -sf -t $(DESTDIR)/usr/lib/systemd/system/local-fs.target.wants \
-		/usr/lib/systemd/system/var-tmp-portage.mount
+		../var-tmp-portage.mount
 
 	install -d $(DESTDIR)/usr/lib/systemd/system/shutdown.target.wants
 	ln -sf -t $(DESTDIR)/usr/lib/systemd/system/shutdown.target.wants \
-		/usr/lib/systemd/system/bootvine-shutdown.service
+		../bootvine-shutdown.service
 
 	install -d $(DESTDIR)/etc/systemd/system
 	ln -sf /usr/lib/systemd/system/dbus-broker.service \
@@ -421,9 +421,9 @@ ifeq ($(SERVER),yes)
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system/podman-auto-update.timer.d \
 		usr/lib/systemd/system/podman-auto-update.timer.d/20-schedule.conf
 
-	install -d $(DESTDIR)/etc/systemd/system/timers.target.wants
-	ln -sf -t $(DESTDIR)/etc/systemd/system/timers.target.wants \
-		/usr/lib/systemd/system/podman-auto-update.timer
+	install -d $(DESTDIR)/usr/lib/systemd/system/timers.target.wants
+	ln -sf -t $(DESTDIR)/usr/lib/systemd/system/timers.target.wants \
+		../podman-auto-update.timer
 endif
 
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system.conf.d \
