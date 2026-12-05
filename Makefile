@@ -387,9 +387,17 @@ endif
 		usr/lib/systemd/system/nextcloud-background.timer \
 		usr/lib/systemd/system/var-tmp-portage.mount
 
+	install -d $(DESTDIR)/usr/lib/systemd/system/sysinit.target.wants
+	ln -sf -t $(DESTDIR)/usr/lib/systemd/system/sysinit.target.wants \
+		/usr/lib/systemd/system/bootvine.service
+
 	install -d $(DESTDIR)/usr/lib/systemd/system/local-fs.target.wants
 	ln -sf -t $(DESTDIR)/usr/lib/systemd/system/local-fs.target.wants \
-		../var-tmp-portage.mount
+		/usr/lib/systemd/system/var-tmp-portage.mount
+
+	install -d $(DESTDIR)/usr/lib/systemd/system/shutdown.target.wants
+	ln -sf -t $(DESTDIR)/usr/lib/systemd/system/shutdown.target.wants \
+		/usr/lib/systemd/system/bootvine-shutdown.service
 
 	install -d $(DESTDIR)/etc/systemd/system
 	ln -sf /usr/lib/systemd/system/dbus-broker.service \
