@@ -401,6 +401,7 @@ endif
 	ln -sf -t $(DESTDIR)/etc/systemd/system/shutdown.target.wants \
 		/usr/lib/systemd/system/bootvine-shutdown.service
 
+	# units with install alias, symlink masking what they replace in /etc
 	install -d $(DESTDIR)/etc/systemd/system
 	ln -sf /usr/lib/systemd/system/dbus-broker.service \
 		$(DESTDIR)/etc/systemd/system/dbus.service
