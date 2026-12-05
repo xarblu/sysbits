@@ -102,6 +102,9 @@ ifeq ($(SERVER),yes)
 		etc/containers/systemd/whatsupdocker.network \
 		etc/containers/systemd/whatsupdocker.pod
 
+	install -Dm644 -t $(DESTDIR)/var/lib/containerfiles/immich \
+		var/lib/containerfiles/immich/helmet.json
+
 	install -Dm644 -t $(DESTDIR)/var/lib/containerfiles/tmodloader \
 		var/lib/containerfiles/tmodloader/Containerfile \
 		var/lib/containerfiles/tmodloader/entry-point.sh

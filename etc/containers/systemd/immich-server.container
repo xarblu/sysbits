@@ -31,7 +31,7 @@ Volume=/etc/localtime:/etc/localtime:ro
 
 # custom CSP, keep updated with:
 # https://github.com/immich-app/immich/blob/main/server/helmet.json
-Volume=/var/lib/immich/helmet.json:/usr/src/app/server/helmet.json:ro
+Volume=/var/lib/containerfiles/immich/helmet.json:/usr/src/app/server/helmet.json:ro
 
 AddDevice=/dev/dri:/dev/dri
 
