@@ -89,10 +89,10 @@ dev-libs/mimalloc
 
 # Kernel
 sys-apps/kexec-tools
+sys-firmware/sof-firmware
 sys-kernel/cachyos-kernel
 sys-kernel/linux-firmware
 sys-kernel/scx
-sys-kernel/sof-firmware
 
 # System tools/services
 sys-apps/bootvine
