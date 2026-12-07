@@ -12,6 +12,7 @@ kde-plasma/plasma-login-manager
 app-admin/bitwarden-desktop-bin
 dev-games/aseprite
 mail-client/thunderbird
+media-gfx/inkscape
 media-gfx/krita
 media-video/jellyfin-mpv-shim
 sci-calculators/qalculate-gtk
