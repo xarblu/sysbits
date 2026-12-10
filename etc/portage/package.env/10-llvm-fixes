@@ -65,6 +65,7 @@ dev-libs/opencl-clang:16 ld-allow-undefined-version
 dev-libs/opencl-clang:17 ld-allow-undefined-version
 dev-libs/opencl-clang:22 ld-allow-undefined-version
 net-firewall/ipset ld-allow-undefined-version
+net-libs/libtirpc ld-allow-undefined-version
 sys-libs/libfaketime ld-allow-undefined-version
 # ld.lld: error: undefined reference: *
 games-emulation/mgba ld-allow-shlib-undefined
@@ -151,6 +152,7 @@ sys-devel/dwz no-prepend-llvm-path
 # currently failing with dev-build/autoconf-2.73's new defaults
 dev-lang/ghc autoconf-2_72
 dev-tcltk/tix autoconf-2_73-std-17
+net-libs/libtirpc autoconf-2_73-std-17
 # insanely RAM hungry (~3GiB per job)
 llvm-core/flang limit-jobs-halfnproc
 #[END] misc
