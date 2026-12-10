@@ -28,11 +28,6 @@ media-libs/libopenmpt gcc
 # libc++: using namespace __gnu_cxx
 # easier to just build with gcc
 dev-debug/systemtap gcc
-# does some funky template stuff which clang doesn't like
-# https://github.com/intel/metrics-library/commit/c65edd9083d0fe723f40b0104e6d626fd71017c1
-dev-libs/intel-metrics-library gcc-libcxx
-# bgo#986910
-=x11-libs/libfontenc-1.1.10 gcc-libcxx
 #[END] Compile issues (general clang)
 
 #[START] Compile issues (latest clang)
@@ -61,8 +56,6 @@ app-emulation/wine-vanilla ld-bfd
 # ld.lld: error: version script assignment of * to symbol * failed: symbol not defined
 dev-java/openjdk:21 ld-allow-undefined-version
 dev-libs/libp11 ld-allow-undefined-version
-dev-libs/opencl-clang:16 ld-allow-undefined-version
-dev-libs/opencl-clang:17 ld-allow-undefined-version
 dev-libs/opencl-clang:22 ld-allow-undefined-version
 net-firewall/ipset ld-allow-undefined-version
 net-libs/libtirpc ld-allow-undefined-version
@@ -120,28 +113,15 @@ dev-lang/rust no-lto
 #[END] LTO Issues
 
 #[START] Strict warnings
-app-containers/lxc no-strict-warn
-app-laptop/framework-laptop-kmod no-strict-warn
-app-misc/ddcutil no-strict-warn
-dev-libs/cyrus-sasl no-strict-warn
-dev-ml/gapi-ocaml no-strict-warn
-dev-tcltk/blt no-strict-warn
-dev-util/intel-graphics-compiler no-strict-warn
-dev-util/mesa_clc no-strict-warn
-gnustep-base/gnustep-base no-strict-warn
-media-gfx/imagemagick no-strict-warn
-media-libs/mesa no-strict-warn
-media-libs/virglrenderer no-strict-warn
-media-video/pipewire no-strict-warn
-net-libs/webkit-gtk no-strict-warn
-sys-apps/flatpak no-strict-warn
-x11-libs/pango no-strict-warn
 #[END] Strict warnings
 
-#[START] misc
+#[START] IMPORTANT
 # required so plasmashell works at all...
 llvm-runtimes/libcxx libcxx-typeinfo
 llvm-runtimes/libcxxabi libcxx-typeinfo
+#[END] IMPORTANT
+
+#[START] misc
 # LDSHARED doesn't get set automatically it seems...
 dev-lang/pypy pypy-linker_so
 # expects GNU objcopy in PATH
