@@ -8,7 +8,7 @@ ConditionPathIsSocket=/run/haproxy-admin.sock
 
 [Service]
 Type=oneshot
-ExecStart=/usr/bin/haproxy-crt-store-dumper
+ExecStart=/usr/bin/haproxy-crt-store-dumper --haproxy-cfg /etc/haproxy/conf.d/10-certificates.cfg
 
 ProtectSystem=strict
 ReadWritePaths=/etc/haproxy/ssl
