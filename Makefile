@@ -120,6 +120,18 @@ endif
 		etc/dracut.conf.d/10-compress.conf \
 		etc/dracut.conf.d/20-bootvine.conf
 
+ifeq ($(SERVER),yes)
+	install -Dm644 -t $(DESTDIR)/etc/haproxy/conf.d \
+		etc/haproxy/conf.d/00-global.cfg \
+		etc/haproxy/conf.d/10-certificates.cfg \
+		etc/haproxy/conf.d/20-defaults.cfg \
+		etc/haproxy/conf.d/30-misc.cfg \
+		etc/haproxy/conf.d/40-frontends-http.cfg \
+		etc/haproxy/conf.d/40-frontends-tcp.cfg \
+		etc/haproxy/conf.d/50-backends-http.cfg \
+		etc/haproxy/conf.d/50-backends-tcp.cfg
+endif
+
 	# Kernel Config Specs
 	install -Dm644 -t $(DESTDIR)/etc/kernel/config.d \
 		etc/kernel/config.d/00-systemd.config \
