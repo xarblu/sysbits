@@ -3,11 +3,10 @@ Description=SearXNG Valkey
 RequiresMountsFor=/var/lib/searxng
 
 [Container]
-Image=docker.io/valkey/valkey:9.2.1-alpine3.24
+Image=docker.io/valkey/valkey:9.2.2
 AutoUpdate=registry
 
-Label='wud.tag.include=^9\\.\\d+\\.\\d+-alpine\\d+.\\d+$$'
-Label='wud.tag.transform=^(9\\.\\d+\\.\\d+)(-alpine)(\\d+.\\d+)$$ => $$1$$2.$$3'
+Label='wud.tag.include=^9\\.\\d+\\.\\d+$$'
 Label='wud.link.template=https://github.com/valkey-io/valkey/releases/tag/$${major}.$${minor}.$${patch}'
 Label='wud.watch=true'
 
