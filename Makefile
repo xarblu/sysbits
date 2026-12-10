@@ -130,6 +130,9 @@ ifeq ($(SERVER),yes)
 		etc/haproxy/conf.d/40-frontends-tcp.cfg \
 		etc/haproxy/conf.d/50-backends-http.cfg \
 		etc/haproxy/conf.d/50-backends-tcp.cfg
+
+	install -Dm644 -t $(DESTDIR)/etc/haproxy/ssl \
+		etc/haproxy/ssl/.keep
 endif
 
 	# Kernel Config Specs
