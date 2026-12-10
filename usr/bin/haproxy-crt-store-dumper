@@ -69,7 +69,7 @@ function parse-haproxy-cfg() {
             continue
 
         elif [[ "${line}" =~ ${re_crt_store} ]]; then
-            # previous crt-store section ended
+            # crt-store done, new crt-store
             if [[ -n "${crt_store}" ]]; then
                 consume-crt-store "${crt_store}" "${crt_base}" "${crt_names[@]}"
                 crt_store=""
@@ -79,7 +79,7 @@ function parse-haproxy-cfg() {
             crt_store="${BASH_REMATCH[1]}"
 
         elif [[ "${line}" =~ ${re_other_section} ]]; then
-            # previous crt-store section ended
+            # crt-store done, new section
             if [[ -n "${crt_store}" ]]; then
                 consume-crt-store "${crt_store}" "${crt_base}" "${crt_names[@]}"
                 crt_store=""
@@ -94,6 +94,14 @@ function parse-haproxy-cfg() {
             crt_names+=( "${BASH_REMATCH[1]}${BASH_REMATCH[2]:+:}${BASH_REMATCH[2]}" )
         fi
     done
+
+    # crt-store done, EOF
+    if [[ -n "${crt_store}" ]]; then
+        consume-crt-store "${crt_store}" "${crt_base}" "${crt_names[@]}"
+        crt_store=""
+        crt_base=""
+        crt_names=()
+    fi
 }
 
 # dump a cert to the given destination file
