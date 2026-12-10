@@ -100,7 +100,9 @@ ifeq ($(SERVER),yes)
 		etc/containers/systemd/whatsupdocker-app.container \
 		etc/containers/systemd/whatsupdocker-podman-socket-proxy.container \
 		etc/containers/systemd/whatsupdocker.network \
-		etc/containers/systemd/whatsupdocker.pod
+		etc/containers/systemd/whatsupdocker.pod \
+		etc/containers/systemd/znc.container \
+		etc/containers/systemd/znc.network
 
 	install -Dm644 -t $(DESTDIR)/var/lib/containerfiles/immich \
 		var/lib/containerfiles/immich/helmet.json

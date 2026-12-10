@@ -1,0 +1,34 @@
+[Unit]
+Description=ZNC IRC Bouncer
+RequiresMountsFor=/var/lib/znc
+
+[Container]
+Image=docker.io/library/znc:1.10.3
+AutoUpdate=registry
+
+Label='wud.tag.include=^\\d+\\.\\d+\\.\\d+$$'
+Label='wud.link.template=https://wiki.znc.in/ChangeLog/$${major}.$${minor}.$${patch}'
+Label='wud.watch=true'
+
+Label='glance.name=ZNC'
+Label='glance.icon=/assets/services/znc.png'
+Label='glance.url=https://znc.sillylizard.dev/'
+Label='glance.description=IRC Bouncer'
+Label='glance.hide=false'
+Label='glance.id=znc'
+
+UserNS=auto
+Network=znc.network
+
+Volume=/var/lib/znc/data:/znc-data:idmap
+Volume=/etc/localtime:/etc/localtime:ro
+
+#HealthCmd=
+#Notify=healthy
+
+[Service]
+TimeoutStartSec=10min
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
