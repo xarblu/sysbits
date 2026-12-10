@@ -3,9 +3,10 @@ Description=Scrutiny InfluxDB
 RequiresMountsFor=/var/lib/scrutiny
 
 [Container]
-Image=docker.io/influxdb:2.10.1-alpine
+Image=docker.io/influxdb:2.10.3
 AutoUpdate=registry
-Label='wud.tag.include=^2\\.\\d+\\.\\d+-alpine$$'
+
+Label='wud.tag.include=^2\\.\\d+\\.\\d+$$'
 Label='wud.watch=true'
 
 Label='glance.name=Database'
