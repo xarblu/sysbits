@@ -7,10 +7,11 @@ RequiresMountsFor=/var/lib/nextcloud-container
 Wants=nextcloud-background.timer
 
 [Container]
-Image=docker.io/library/nextcloud:35.0.3-apache
+Image=docker.io/library/nextcloud:35.0.4-apache
 AutoUpdate=registry
 
 Label='wud.tag.include=^\\d+\\.\\d+\\.\\d+-apache$$'
+Label='wud.tag.transform=^(\\d+\\.\\d+\\.\\d+)-apache$$ => $$1'
 Label='wud.link.template=https://nextcloud.com/changelog/#$${major}-$${minor}-$${patch}'
 Label='wud.watch=true'
 
