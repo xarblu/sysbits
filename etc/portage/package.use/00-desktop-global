@@ -33,6 +33,8 @@
 # USE
 # Toolchain
 */* clang llvm-libunwind libcxx pgo lto -openmp cpudetection -debug -debuginfod
+# Portage
+*/* verify-sig
 # Compression
 */* brotli lzma zstd
 # System
@@ -49,5 +51,7 @@
 */* webp jpegxl opus heif avif raw -vlc
 # Network
 */* ipv6 nftables firewalld quic http2 http3 -ppp -wext -modemmanager
+# I/O
+*/* io-uring aio
 # other
-*/* flatpak -accessibility -grub appindicator cjk verify-sig gmp
+*/* flatpak -accessibility -grub appindicator cjk gmp
