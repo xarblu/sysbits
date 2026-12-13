@@ -1,0 +1,13 @@
+diff --git a/level_zero/sysman/source/shared/linux/pmu/sysman_pmu_imp_xe.cpp b/level_zero/sysman/source/shared/linux/pmu/sysman_pmu_imp_xe.cpp
+index cc1ec45..9ff4879 100644
+--- a/level_zero/sysman/source/shared/linux/pmu/sysman_pmu_imp_xe.cpp
++++ b/level_zero/sysman/source/shared/linux/pmu/sysman_pmu_imp_xe.cpp
+@@ -9,6 +9,8 @@
+ #include "level_zero/sysman/source/shared/linux/pmu/sysman_pmu_imp.h"
+ #include "level_zero/sysman/source/shared/linux/sysman_fs_access_interface.h"
+ 
++#include <cstdlib>
++
+ namespace L0 {
+ namespace Sysman {
+ 
