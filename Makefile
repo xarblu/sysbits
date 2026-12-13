@@ -360,7 +360,9 @@ endif
 
 ifeq ($(DESKTOP),yes)
 	install -Dm644 -t $(DESTDIR)/etc/proton/proton-cachyos-portage \
-		etc/proton/proton-cachyos-portage/user_settings.py \
+		etc/proton/proton-cachyos-portage/user_settings.py
+
+	install -Dm644 -t $(DESTDIR)/etc/proton/proton-ge-custom-portage \
 		etc/proton/proton-ge-custom-portage/user_settings.py
 endif
 
