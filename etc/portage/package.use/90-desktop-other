@@ -127,7 +127,7 @@ sys-apps/systemd elfutils tpm boot cryptsetup ukify curl http qrcode xkb
 sys-apps/zram-generator -man
 sys-block/fio -gtk gnuplot python
 sys-fs/bcachefs-tools dist-kernel initramfs modules
-sys-kernel/cachyos-kernel rust scx -lto -cfi
+sys-kernel/cachyos-kernel rust scx symlink -lto -cfi
 sys-kernel/cachyos-settings zram
 sys-kernel/installkernel dracut module-rebuild systemd-boot uki ukify
 sys-kernel/kernelscripts eclean-kernel
