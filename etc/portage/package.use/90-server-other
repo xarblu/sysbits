@@ -44,7 +44,7 @@ sys-apps/util-linux tty-helpers
 sys-apps/zram-generator -man
 sys-fs/bcachefs-tools dist-kernel initramfs modules
 sys-fs/udisks lvm
-sys-kernel/cachyos-kernel -cachyos -hardened server rust scx -lto
+sys-kernel/cachyos-kernel -cachyos -hardened server rust scx symlink -lto
 sys-kernel/installkernel dracut systemd-boot uki ukify
 sys-kernel/kernelscripts eclean-kernel
 sys-libs/libblockdev lvm
