@@ -4,7 +4,7 @@ After=nextcloud-server.service nextcloud-valkey.service nextcloud-database.servi
 Requires=nextcloud-server.service nextcloud-valkey.service nextcloud-database.service
 
 [Container]
-Image=ghcr.io/nextcloud/notify_push:v1.4.2
+Image=ghcr.io/nextcloud/notify_push:v1.5.1
 AutoUpdate=registry
 
 Label='wud.tag.include=^v\\d+\\.\\d+\\.\\d+$$'
