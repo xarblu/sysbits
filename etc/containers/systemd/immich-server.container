@@ -6,7 +6,7 @@ Wants=immich-machine-learning.service
 RequiresMountsFor=/var/lib/immich
 
 [Container]
-Image=ghcr.io/immich-app/immich-server:v4.0.0-rc.3
+Image=ghcr.io/immich-app/immich-server:v4.0.0
 AutoUpdate=registry
 
 Label='wud.tag.include=^v\\d+\\.\\d+\\.\\d+(-rc\\.\\d+)?$$'
@@ -26,6 +26,7 @@ Pod=immich.pod
 EnvironmentFile=/var/lib/immich/immich-server.env
 
 Volume=/var/lib/immich/server-data:/data:idmap
+Volume=/var/lib/immich/server-cache:/cache:idmap
 Volume=/var/lib/immich/external-libraries:/external-libraries:idmap
 Volume=/etc/localtime:/etc/localtime:ro
 
