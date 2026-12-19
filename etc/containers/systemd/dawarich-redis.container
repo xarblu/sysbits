@@ -16,13 +16,11 @@ Label='glance.parent=dawarich'
 
 Pod=dawarich.pod
 
-EnvironmentFile=/var/lib/dawarich/dawarich-postgres.env
-
 Volume=/var/lib/dawarich/shared:/data:idmap
 
-Exec=redis-server --save 900 1 --save 300 10 --appendonly no
+Exec=redis-server --save 3600 1 --appendonly no
 
-HealthCmd=redis-cli --raw incr ping
+HealthCmd=redis-cli -e ping
 Notify=healthy
 
 [Service]
