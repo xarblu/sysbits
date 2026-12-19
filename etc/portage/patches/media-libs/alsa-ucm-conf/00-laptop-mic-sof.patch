@@ -1,0 +1,20 @@
+diff --git a/ucm2/HDA/HiFi-mic.conf b/ucm2/HDA/HiFi-mic.conf
+index 409c38d..70807e3 100644
+--- a/ucm2/HDA/HiFi-mic.conf
++++ b/ucm2/HDA/HiFi-mic.conf
+@@ -356,7 +356,14 @@ DefineMacro.HDACaptureDevice.SectionDevice."${var:__DevName}" {
+ 			Type String
+ 			Empty "${var:__JackName}"
+ 		}
+-		False.Value.JackControl "${var:__JackName}"
++		False.If.not_mic1 {
++			Condition {
++				Type String
++				String1 "${var:__DevName}"
++				String2 "Mic1"
++			}
++			False.Value.JackControl "${var:__JackName}"
++		}
+ 	}
+ 
+ 	If.conflict1 {
