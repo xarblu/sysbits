@@ -1,50 +1,104 @@
 #!/usr/bin/env bash
 
-set -euo pipefail
+if ! source /lib/gentoo/functions.sh; then
+    printf 'Failed to source gentoo functions from /lib/gentoo/functions.sh\n'
+    printf 'Is sys-apps/gentoo-functions installed?\n'
+fi
 
 # environment config
-: "${SUDO:=sudo}"
+: "${PKGDIR:=/var/db/pkg}"
+PKGDIR="${PKGDIR%/}"
 
-# arg parser
-for arg; do
-    case "${arg}" in
-        --)
-            # following args are for emerge
-            shift
-            break
-            ;;
-        --*)
-            # invalid flag
-            echo "Unknown flag: ${arg}"
-            exit 1
-            ;;
-        *)
-            # positional args
-            if [[ -z "${AGE:-}" ]]; then
-                if ! [[ "${arg}" =~ [0-9]+ ]]; then
-                    echo "Not a valid integer: ${arg}"
-                    exit 1
-                fi
-                AGE="${arg}"
+
+function help_msg() {
+    printf 'Usage: %s <age in days> [-- {emerge args}]\n' "${BASH_SOURCE[0]##*/}"
+}
+
+# Usage: <variable to atomify by name>
+# Converts values in referenced variable
+# from path to versioned portage atom
+#
+# Example:
+#   /var/db/pkg/dev-util/intltool-0.51.0-r3
+#       -> =dev-util/intltool-0.51.0-r3
+function atomify() {
+    (( ${#} == 1 )) || die "atomify: expected exactly 1 argument"
+
+    local -n ref="${1}"
+    local -a paths
+    local path
+    local re_atom="^${PKGDIR//\//\\\/}/([[:alnum:]][^/]+[[:alnum:]]/[[:alnum:]][^/]+[[:alnum:]])$"
+
+    paths=( "${ref[@]}" )
+    ref=()
+
+    for path in "${paths[@]}"; do
+        if [[ "${path}" =~ ${re_atom} ]]; then
+            ref+=( "=${BASH_REMATCH[1]}" )
+        fi
+    done
+}
+
+function main() {
+    local arg
+    local age=''
+    local -a pkgs
+
+    for arg; do
+        case "${arg}" in
+            --)
+                # following args are for emerge
                 shift
-                continue
-            fi
-            echo "Unknown positional arg: ${arg}"
-            exit 1
-            ;;
-    esac
-done
+                break
+                ;;
+            --help|-h)
+                help_msg
+                exit 0
+                ;;
+            --*)
+                # invalid flag
+                eerror "Unknown flag: ${arg}"
+                help_msg
+                die "invalid flag"
+                ;;
+            *)
+                # positional args
+                if [[ -z "${age:-}" ]]; then
+                    if ! [[ "${arg}" =~ [0-9]+ ]]; then
+                        eerror "Not a valid integer: ${arg}"
+                        help_msg
+                        exit 1
+                    fi
+                    age="${arg}"
+                    shift
+                    continue
+                fi
+                eerror "Unknown positional arg: ${arg}"
+                help_msg
+                die "invalid argument"
+                ;;
+        esac
+    done
 
-if [[ -z "${AGE:-}" ]]; then
-    echo "Usage: ${BASH_SOURCE[0]##*/} <age in days> [-- {emerge args}]"
-    exit 1
-fi
+    if [[ -z "${age:-}" ]]; then
+        help_msg
+        die "age missing"
+    fi
 
-PKGS=( $(find /var/db/pkg/ -type d -mtime "+${AGE}" | perl -n -e 'print "=$1\n" if /^\/var\/db\/pkg\/([^\/]+\/[^\/]+)$/') )
+    mapfile -t pkgs < <(find "${PKGDIR}" -type d -mtime "+${age}")
 
-if [[ -z "${PKGS[*]}" ]]; then
-    echo "No packages older than ${AGE} days found"
-    exit 0
-fi
+    atomify pkgs
 
-"${SUDO}" emerge "${@}" --oneshot --getbinpkg=n --usepkg=n "${PKGS[@]}"
+    if (( ${#pkgs[*]} == 0 )); then
+        einfo "No packages older than ${age} days found"
+        exit 0
+    fi
+
+    einfo "Found ${#pkgs[@]} packages older than ${age} days"
+
+    set -- emerge "${@}" --oneshot --getbinpkg=n --usepkg=n "${pkgs[@]}"
+    einfo "${*}"
+    "${@}"
+}
+
+main "${@}"
