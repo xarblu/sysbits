@@ -10,3 +10,6 @@
 >=sys-kernel/scx-1.1.4_pre20261012 LLVM_SLOT: -* 23
 sys-fs/bcachefs-tools LLVM_SLOT: -* 23
 www-client/firefox LLVM_SLOT: -* 23
+
+# held back by dev-util/intel-graphics-compiler
+>=dev-libs/intel-vc-intrinsics-0.27.0 LLVM_SLOT: -* 22
