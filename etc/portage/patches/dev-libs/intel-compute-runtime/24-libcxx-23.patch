@@ -1,0 +1,12 @@
+diff --git a/shared/source/memory_manager/deferred_deleter.cpp b/shared/source/memory_manager/deferred_deleter.cpp
+index 50fcfb2..3eb3395 100644
+--- a/shared/source/memory_manager/deferred_deleter.cpp
++++ b/shared/source/memory_manager/deferred_deleter.cpp
+@@ -12,6 +12,7 @@
+ 
+ #include <algorithm>
+ #include <iterator>
++#include <thread>
+ 
+ namespace NEO {
+ DeferredDeleter::DeferredDeleter() = default;

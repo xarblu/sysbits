@@ -1,0 +1,12 @@
+diff --git a/shared/source/os_interface/linux/drm_wrappers.cpp b/shared/source/os_interface/linux/drm_wrappers.cpp
+index a60be0d..6efc49a 100644
+--- a/shared/source/os_interface/linux/drm_wrappers.cpp
++++ b/shared/source/os_interface/linux/drm_wrappers.cpp
+@@ -11,6 +11,7 @@
+ 
+ #include "drm.h"
+ 
++#include <cerrno>
+ #include <cstddef>
+ 
+ namespace NEO {
