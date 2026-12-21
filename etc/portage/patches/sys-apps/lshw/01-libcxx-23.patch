@@ -1,0 +1,12 @@
+diff --git a/src/core/spd.cc b/src/core/spd.cc
+index babdf1b..2dc67f2 100644
+--- a/src/core/spd.cc
++++ b/src/core/spd.cc
+@@ -10,6 +10,7 @@
+ #include <dirent.h>
+ #include <stdio.h>
+ #include <cstring>
++#include <cstdlib>
+ 
+ __ID("@(#) $Id$");
+ 
