@@ -1,0 +1,12 @@
+diff --git a/instrumentation/metrics_discovery/common/internal/md_metric_prototype.cpp b/instrumentation/metrics_discovery/common/internal/md_metric_prototype.cpp
+index c02d963..a9c8002 100644
+--- a/instrumentation/metrics_discovery/common/internal/md_metric_prototype.cpp
++++ b/instrumentation/metrics_discovery/common/internal/md_metric_prototype.cpp
+@@ -17,6 +17,7 @@ SPDX-License-Identifier: MIT
+ 
+ #include "md_utils.h"
+ 
++#include <algorithm>
+ #include <limits>
+ #include <regex>
+ 
