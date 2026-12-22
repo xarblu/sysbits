@@ -25,7 +25,7 @@ RunInit=true
 
 # setup page
 # TODO: remove after
-PublishPort=127.0.0.1:9030:8080/tcp
+PublishPort=127.0.0.1:9031:8080/tcp
 
 #PublishPort=25:25
 #PublishPort=465:465
