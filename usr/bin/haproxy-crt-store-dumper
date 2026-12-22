@@ -108,7 +108,7 @@ function parse-haproxy-cfg() {
 # into private key and public key (chain)
 function split-cert() {
     local crt="${1}"
-    local i
+    local i marker file
     local -a content
 
     [[ -r "${crt}" ]] || die "Certificate ${crt} not readable"
@@ -124,27 +124,26 @@ function split-cert() {
 
     for ((i=0; i < ${#content[@]}; i++)); do
         case "${content[i]}" in
-            '-----BEGIN PRIVATE KEY-----') 
-                printf '%s' "${content[i]}" >> "${crt_privkey}" \
-                    || die "Could not write ${crt_privkey}"
-                until [[ "${content[i]}" == '-----END PRIVATE KEY-----' ]]; do
-                    printf '%s' "${content[i]}" >> "${crt_privkey}" \
-                        || die "Could not write ${crt_privkey}"
-                    ((++i < ${#content[@]})) || die "Missing '-----END PRIVATE KEY-----' end marker"
-                done
+            '-----BEGIN PRIVATE KEY-----')
+                marker='-----END PRIVATE KEY-----'
+                file="${crt_privkey}"
                 ;;
-            '-----BEGIN CERTIFICATE-----') 
-                printf '%s' "${content[i]}" >> "${crt_pubkey_chain}" \
-                    || die "Could not write ${crt_pubkey_chain}"
-                until [[ "${content[i]}" == '-----END CERTIFICATE-----' ]]; do
-                    printf '%s' "${content[i]}" >> "${crt_pubkey_chain}" \
-                        || die "Could not write ${crt_pubkey_chain}"
-                    ((++i < ${#content[@]})) || die "Missing '-----END CERTIFICATE-----' end marker"
-                done
+
+            '-----BEGIN CERTIFICATE-----')
+                marker='-----END CERTIFICATE-----'
+                file="${crt_pubkey_chain}"
                 ;;
+
             *) die "Failed to parse line ${content[i]} from ${crt}" ;;
         esac
+
+        while :; do 
+            printf '%s\n' "${content[i]}" >> "${file}" || die "Could not write ${file}"
+            [[ "${content[i]}" == "${marker}" ]] && break
+            ((++i < ${#content[@]})) || die "Missing ${marker@Q} end marker"
+        done
     done
+
     return 0
 }
 
