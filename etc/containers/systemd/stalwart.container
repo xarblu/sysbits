@@ -39,8 +39,9 @@ PublishPort=127.0.0.1:9031:80
 #Environment=STALWART_RECOVERY_MODE=1
 #PublishPort=127.0.0.1:9033:8080
 
-# STARTTLS needs an actual cert :p
-Volume=/etc/haproxy/ssl/mail.sillylizard.dev.pem:/ssl/mail.sillylizard.dev.pem:ro
+# STARTTLS needs actual certs :p
+Volume=/etc/haproxy/ssl/mail.sillylizard.dev-pubkey+chain.pem:/ssl/mail.sillylizard.dev-pubkey+chain.pem:ro
+Volume=/etc/haproxy/ssl/mail.sillylizard.dev-privkey.pem:/ssl/mail.sillylizard.dev-privkey.pem:ro
 
 Volume=/var/lib/stalwart/config:/etc/stalwart:idmap
 Volume=/var/lib/stalwart/data:/var/lib/stalwart:idmap
