@@ -49,8 +49,6 @@ ifeq ($(SERVER),yes)
 		etc/containers/systemd/immich.pod \
 		etc/containers/systemd/jellyfin.container \
 		etc/containers/systemd/jellyfin.network \
-		etc/containers/systemd/mailserver.container \
-		etc/containers/systemd/mailserver.network \
 		etc/containers/systemd/maptile-cache.container \
 		etc/containers/systemd/maptile-cache.network \
 		etc/containers/systemd/navidrome.container \
