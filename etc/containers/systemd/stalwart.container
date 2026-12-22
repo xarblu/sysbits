@@ -13,7 +13,7 @@ Label='wud.watch=true'
 
 Label='glance.name=Stalwart'
 Label='glance.icon=/assets/services/stalwart.svg'
-Label='glance.url=https://stalwart.sillylizard.dev/'
+Label='glance.url=https://mail.sillylizard.dev/'
 Label='glance.description=Mail and Collaboration Server'
 Label='glance.hide=false'
 Label='glance.id=stalwart'
