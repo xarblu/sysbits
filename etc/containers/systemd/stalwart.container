@@ -26,7 +26,7 @@ RunInit=true
 # haproxy handles SSL termination and forwarding for all
 # of these, these are just the plain non-tls ports
 # smtp
-PublishPort=127.0.0.1:1025:25
+PublishPort=127.0.0.1:10025:25
 # imap
 PublishPort=127.0.0.1:10143:143
 # pop3
