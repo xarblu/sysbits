@@ -31,8 +31,6 @@ PublishPort=127.0.0.1:1025:25
 PublishPort=127.0.0.1:10143:143
 # pop3
 PublishPort=127.0.0.1:10110:110
-# sieve
-PublishPort=127.0.0.1:4190:4190
 # http
 PublishPort=127.0.0.1:9031:80
 
