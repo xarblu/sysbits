@@ -1,0 +1,49 @@
+[Unit]
+Description=Stalwart Server
+RequiresMountsFor=/var/lib/stalwart
+
+[Container]
+Image=ghcr.io/stalwartlabs/stalwart:v1.3.2
+AutoUpdate=registry
+
+Label='wud.tag.include=^v\\d+\\.\\d+\\.\\d+$$'
+Label='wud.tag.transform=^v(\\d+\\.\\d+\\.\\d+)$$ => $$1'
+Label='wud.link.template=https://github.com/stalwartlabs/stalwart/releases/tag/v$${major}.$${minor}.$${patch}'
+Label='wud.watch=true'
+
+Label='glance.name=Stalwart'
+Label='glance.icon=/assets/services/stalwart.svg'
+Label='glance.url=https://stalwart.sillylizard.dev/'
+Label='glance.description=Mail and Collaboration Server'
+Label='glance.hide=false'
+Label='glance.id=stalwart'
+
+UserNS=auto
+Network=stalwart.network
+
+RunInit=true
+
+# setup page
+# TODO: remove after
+PublishPort=127.0.0.1:9030:8080/tcp
+
+#PublishPort=25:25
+#PublishPort=465:465
+#PublishPort=993:993
+#PublishPort=995:995
+#PublishPort=4190:4190
+#PublishPort=443:443
+
+Volume=/var/lib/stalwart/config:/etc/stalwart:idmap
+Volume=/var/lib/stalwart/data:/var/lib/stalwart:idmap
+Volume=/etc/localtime:/etc/localtime:ro
+
+#HealthCmd=wget -q --spider http://127.0.0.1:8080/
+#Notify=healthy
+
+[Service]
+TimeoutStartSec=10min
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
