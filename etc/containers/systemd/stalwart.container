@@ -23,15 +23,18 @@ Network=stalwart.network
 
 RunInit=true
 
-# haproxy handles SSL termination for all of these
-# TODO: setup non-tls listeners and 
-#PublishPort=127.0.0.1:1025:25
-#PublishPort=127.0.0.1:10465:465
-#PublishPort=127.0.0.1:10993:993
-#PublishPort=127.0.0.1:10995:995
-#PublishPort=127.0.0.1:14190:4190
+# haproxy handles SSL termination and forwarding for all
+# of these, these are just the plain non-tls ports
+# smtp
+PublishPort=127.0.0.1:1025:25
+# imap
+PublishPort=127.0.0.1:10143:143
+# pop3
+PublishPort=127.0.0.1:10110:110
+# sieve
+PublishPort=127.0.0.1:4190:4190
+# http
 PublishPort=127.0.0.1:9031:80
-PublishPort=127.0.0.1:9032:443
 
 # recovery mode
 # access via ssh -L 8080:127.0.0.1:9033 <host>
