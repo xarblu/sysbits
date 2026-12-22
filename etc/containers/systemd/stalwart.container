@@ -24,12 +24,13 @@ Network=stalwart.network
 RunInit=true
 
 # haproxy handles SSL termination for all of these
-PublishPort=127.0.0.1:1025:25
-PublishPort=127.0.0.1:10465:465
-PublishPort=127.0.0.1:10993:993
-PublishPort=127.0.0.1:10995:995
-PublishPort=127.0.0.1:14190:4190
-PublishPort=127.0.0.1:10443:443
+# TODO: setup non-tls listeners and 
+#PublishPort=127.0.0.1:1025:25
+#PublishPort=127.0.0.1:10465:465
+#PublishPort=127.0.0.1:10993:993
+#PublishPort=127.0.0.1:10995:995
+#PublishPort=127.0.0.1:14190:4190
+PublishPort=127.0.0.1:9031:8080
 
 Volume=/var/lib/stalwart/config:/etc/stalwart:idmap
 Volume=/var/lib/stalwart/data:/var/lib/stalwart:idmap
