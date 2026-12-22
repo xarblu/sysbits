@@ -43,8 +43,8 @@ Volume=/var/lib/stalwart/config:/etc/stalwart:idmap
 Volume=/var/lib/stalwart/data:/var/lib/stalwart:idmap
 Volume=/etc/localtime:/etc/localtime:ro
 
-#HealthCmd=wget -q --spider http://127.0.0.1:8080/
-#Notify=healthy
+HealthCmd=curl --fail-with-body --silent --show-error http://127.0.0.1:80/healthz/live
+Notify=healthy
 
 [Service]
 TimeoutStartSec=10min
