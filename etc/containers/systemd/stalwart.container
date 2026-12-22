@@ -45,7 +45,6 @@ Volume=/etc/haproxy/ssl/mail.sillylizard.dev-privkey.pem:/ssl/mail.sillylizard.d
 
 Volume=/var/lib/stalwart/config:/etc/stalwart:idmap
 Volume=/var/lib/stalwart/data:/var/lib/stalwart:idmap
-Volume=/etc/localtime:/etc/localtime:ro
 
 HealthCmd=curl --fail-with-body --silent --show-error http://127.0.0.1:80/healthz/live
 Notify=healthy
