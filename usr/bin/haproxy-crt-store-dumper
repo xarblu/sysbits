@@ -104,6 +104,50 @@ function parse-haproxy-cfg() {
     fi
 }
 
+# split a combined privkey+chain cert
+# into private key and public key (chain)
+function split-cert() {
+    local crt="${1}"
+    local i
+    local -a content
+
+    [[ -r "${crt}" ]] || die "Certificate ${crt} not readable"
+    [[ "${crt}" == *.pem ]] || die "Certificate ${crt} has no .pem extension"
+
+    local crt_privkey="${crt%.pem}-privkey.pem"
+    local crt_pubkey_chain="${crt%.pem}-pubkey+chain.pem"
+
+    mapfile -t content < "${crt}" || die "Failed to read ${crt}"
+
+    printf '' > "${crt_privkey}" || die "Could not write ${crt_privkey}"
+    printf '' > "${crt_pubkey_chain}" || die "Could not write ${crt_pubkey_chain}"
+
+    for ((i=0; i < ${#content[@]}; i++)); do
+        case "${content[i]}" in
+            '-----BEGIN PRIVATE KEY-----') 
+                printf '%s' "${content[i]}" >> "${crt_privkey}" \
+                    || die "Could not write ${crt_privkey}"
+                until [[ "${content[i]}" == '-----END PRIVATE KEY-----' ]]; do
+                    printf '%s' "${content[i]}" >> "${crt_privkey}" \
+                        || die "Could not write ${crt_privkey}"
+                    ((++i < ${#content[@]})) || die "Missing '-----END PRIVATE KEY-----' end marker"
+                done
+                ;;
+            '-----BEGIN CERTIFICATE-----') 
+                printf '%s' "${content[i]}" >> "${crt_pubkey_chain}" \
+                    || die "Could not write ${crt_pubkey_chain}"
+                until [[ "${content[i]}" == '-----END CERTIFICATE-----' ]]; do
+                    printf '%s' "${content[i]}" >> "${crt_pubkey_chain}" \
+                        || die "Could not write ${crt_pubkey_chain}"
+                    ((++i < ${#content[@]})) || die "Missing '-----END CERTIFICATE-----' end marker"
+                done
+                ;;
+            *) die "Failed to parse line ${content[i]} from ${crt}" ;;
+        esac
+    done
+    return 0
+}
+
 # dump a cert to the given destination file
 # returns 1 on failure
 function dump-cert() {
@@ -153,6 +197,8 @@ function dump-cert() {
     else
         die "socat invocation failed"
     fi
+
+    split-cert "${crt_dest}"
 
     return 0
 }
