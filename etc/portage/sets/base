@@ -40,6 +40,7 @@ sys-fs/xfsprogs
 
 ## Terminal/Shell
 app-admin/sudo-rs
+app-editors/neovim
 app-misc/fastfetch
 app-misc/jq
 app-misc/ranger
@@ -53,12 +54,6 @@ sys-apps/fd
 sys-apps/mawk
 sys-apps/moreutils
 sys-apps/ripgrep
-
-## Neovim
-app-editors/neovim
-dev-libs/tree-sitter-meta
-dev-python/pynvim
-dev-util/tree-sitter-cli
 
 ## Network
 dev-vcs/git
