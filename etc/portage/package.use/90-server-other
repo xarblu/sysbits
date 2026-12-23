@@ -47,6 +47,7 @@ sys-fs/udisks lvm
 sys-kernel/cachyos-kernel -cachyos -hardened server rust scx symlink -lto
 sys-kernel/installkernel dracut systemd-boot uki ukify
 sys-kernel/kernelscripts eclean-kernel
+sys-kernel/scx -scx-beerland -scx-bpfland -scx-cake -scx-cosmos -scx-eevdf -scx-flash -scx-layered -scx-mitosis -scx-p2dq -scx-pandemonium -scx-rusty
 sys-libs/libblockdev lvm
 sys-process/systemd-cron cron-boot minutely yearly
 www-apps/jellyfin-bin intro-skipper
