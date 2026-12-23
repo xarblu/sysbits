@@ -39,7 +39,7 @@ dev-util/tree-sitter-cli
 dev-util/yaml-language-server
 # tree sitter grammars
 # (deliberately not -meta, which doesn't cover everything)
-# eix --compact --only-names --in-overlay gentoo --category dev-libs tree-sitter | rg -v 'meta|tsx'
+# eix --compact --only-names --in-overlay gentoo --category dev-libs tree-sitter | rg -v 'meta|tsx|markdown-inline'
 dev-libs/tree-sitter
 dev-libs/tree-sitter-bash
 dev-libs/tree-sitter-c
@@ -62,7 +62,6 @@ dev-libs/tree-sitter-json
 dev-libs/tree-sitter-julia
 dev-libs/tree-sitter-lua
 dev-libs/tree-sitter-markdown
-dev-libs/tree-sitter-markdown-inline
 dev-libs/tree-sitter-ocaml
 dev-libs/tree-sitter-php
 dev-libs/tree-sitter-phpdoc
