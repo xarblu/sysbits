@@ -29,12 +29,58 @@ gui-terms/ghostty
 ## Neovim Extras
 # (non-essential stuff like language servers)
 dev-lua/luarocks
+dev-python/pynvim
 dev-python/python-lsp-mypy
 dev-python/python-lsp-server
 dev-util/bash-language-server
 dev-util/lua-language-server
 dev-util/shellcheck
+dev-util/tree-sitter-cli
 dev-util/yaml-language-server
+# tree sitter grammars
+# (deliberately not -meta, which doesn't cover everything)
+# eix --compact --only-names --in-overlay gentoo --category dev-libs tree-sitter | rg -v 'meta|tsx'
+dev-libs/tree-sitter
+dev-libs/tree-sitter-bash
+dev-libs/tree-sitter-c
+dev-libs/tree-sitter-c-sharp
+dev-libs/tree-sitter-clojure
+dev-libs/tree-sitter-cmake
+dev-libs/tree-sitter-cpp
+dev-libs/tree-sitter-css
+dev-libs/tree-sitter-diff
+dev-libs/tree-sitter-embedded-template
+dev-libs/tree-sitter-erlang
+dev-libs/tree-sitter-gleam
+dev-libs/tree-sitter-go
+dev-libs/tree-sitter-haskell
+dev-libs/tree-sitter-html
+dev-libs/tree-sitter-java
+dev-libs/tree-sitter-javascript
+dev-libs/tree-sitter-jsdoc
+dev-libs/tree-sitter-json
+dev-libs/tree-sitter-julia
+dev-libs/tree-sitter-lua
+dev-libs/tree-sitter-markdown
+dev-libs/tree-sitter-markdown-inline
+dev-libs/tree-sitter-ocaml
+dev-libs/tree-sitter-php
+dev-libs/tree-sitter-phpdoc
+dev-libs/tree-sitter-powershell
+dev-libs/tree-sitter-python
+dev-libs/tree-sitter-ql
+dev-libs/tree-sitter-query
+dev-libs/tree-sitter-racket
+dev-libs/tree-sitter-regex
+dev-libs/tree-sitter-ruby
+dev-libs/tree-sitter-rust
+dev-libs/tree-sitter-scala
+dev-libs/tree-sitter-tsq
+dev-libs/tree-sitter-typescript
+dev-libs/tree-sitter-unison
+dev-libs/tree-sitter-vim
+dev-libs/tree-sitter-vimdoc
+dev-libs/tree-sitter-xml
 
 ## Dev
 dev-util/perf
