@@ -95,8 +95,8 @@ media-fonts/nerd-fonts
 media-fonts/twemoji
 
 ## MPV
+media-plugins/mpv-mpris
 media-video/mpv
-mpv-plugin/mpv-mpris
 mpv-plugin/mpv_sponsorblock_minimal
 mpv-plugin/thumbfast
 mpv-plugin/uosc
