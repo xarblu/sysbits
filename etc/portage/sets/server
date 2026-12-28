@@ -13,3 +13,6 @@ net-misc/socat
 
 # TOTP 2FA
 sys-auth/google-authenticator
+
+# backups
+app-backup/borgmatic
