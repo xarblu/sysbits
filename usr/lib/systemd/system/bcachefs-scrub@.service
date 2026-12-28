@@ -2,6 +2,7 @@
 Description=Bcachefs scrub on %f
 ConditionPathIsMountPoint=%f
 RequiresMountsFor=%f
+ConditionACPower=true
 
 [Service]
 Nice=19
