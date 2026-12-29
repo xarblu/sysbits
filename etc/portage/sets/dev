@@ -5,7 +5,9 @@ app-doc/eclass-manpages
 app-portage/pycargoebuild
 dev-go/go-dep-tarball
 dev-python/pytest
+dev-util/pkgcruft
 dev-util/pkgdev
+dev-vcs/pkgcruft-git
 
 # build tools
 sys-devel/mold
