@@ -3,7 +3,7 @@ Description=Stalwart Server
 RequiresMountsFor=/var/lib/stalwart
 
 [Container]
-Image=ghcr.io/stalwartlabs/stalwart:v1.3.2
+Image=ghcr.io/stalwartlabs/stalwart:v1.4.0
 AutoUpdate=registry
 
 Label='wud.tag.include=^v\\d+\\.\\d+\\.\\d+$$'
@@ -38,6 +38,10 @@ PublishPort=127.0.0.1:9031:80
 # access via ssh -L 8080:127.0.0.1:9033 <host>
 #Environment=STALWART_RECOVERY_MODE=1
 #PublishPort=127.0.0.1:9033:8080
+
+# update default roles if change log says so
+# only uncomment on first start after update
+#STALWART_UPDATE_ROLE_PERMISSIONS=true
 
 # STARTTLS needs actual certs :p
 Volume=/etc/haproxy/ssl/mail.sillylizard.dev-pubkey+chain.pem:/ssl/mail.sillylizard.dev-pubkey+chain.pem:ro
