@@ -41,7 +41,7 @@ PublishPort=127.0.0.1:9031:80
 
 # update default roles if change log says so
 # only uncomment on first start after update
-#STALWART_UPDATE_ROLE_PERMISSIONS=true
+#Environment=STALWART_UPDATE_ROLE_PERMISSIONS=true
 
 # STARTTLS needs actual certs :p
 Volume=/etc/haproxy/ssl/mail.sillylizard.dev-pubkey+chain.pem:/ssl/mail.sillylizard.dev-pubkey+chain.pem:ro
