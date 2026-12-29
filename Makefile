@@ -126,7 +126,6 @@ ifeq ($(SERVER),yes)
 		etc/haproxy/conf.d/00-global.cfg \
 		etc/haproxy/conf.d/10-certificates.cfg \
 		etc/haproxy/conf.d/20-defaults.cfg \
-		etc/haproxy/conf.d/30-misc.cfg \
 		etc/haproxy/conf.d/40-frontends-http.cfg \
 		etc/haproxy/conf.d/40-frontends-tcp.cfg \
 		etc/haproxy/conf.d/50-backends-http.cfg \
