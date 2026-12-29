@@ -59,8 +59,6 @@ ifeq ($(SERVER),yes)
 		etc/containers/systemd/nextcloud-valkey.container \
 		etc/containers/systemd/nextcloud.network \
 		etc/containers/systemd/nextcloud.pod \
-		etc/containers/systemd/ntfy.container \
-		etc/containers/systemd/ntfy.network \
 		etc/containers/systemd/peanut.container \
 		etc/containers/systemd/peanut.network \
 		etc/containers/systemd/scrutiny-collector.container \
