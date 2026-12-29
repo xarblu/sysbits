@@ -11,6 +11,7 @@ glance.sillylizard.dev                   glance_http
 grafana.sillylizard.dev                  grafana_http
 haproxy.sillylizard.dev                  haproxy_http
 home-assistant.sillylizard.dev           home-assistant
+www.sillylizard.dev                      hub
 immich.sillylizard.dev                   immich
 jellyfin.sillylizard.dev                 jellyfin
 maptiles.sillylizard.dev                 maptile_cache_http
