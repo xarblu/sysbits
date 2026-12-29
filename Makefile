@@ -119,6 +119,9 @@ endif
 		etc/dracut.conf.d/20-bootvine.conf
 
 ifeq ($(SERVER),yes)
+	install -Dm644 -t $(DESTDIR)/etc/haproxy \
+		etc/haproxy/hostnames.map
+
 	install -Dm644 -t $(DESTDIR)/etc/haproxy/conf.d \
 		etc/haproxy/conf.d/00-global.cfg \
 		etc/haproxy/conf.d/10-certificates.cfg \

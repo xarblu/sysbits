@@ -1,0 +1,34 @@
+# HTTP frontend -> backend map based on Host header
+# Style: backend is primary sort key, then Host header
+#
+# host:                                  backend:
+authentik.sillylizard.dev                authentik_http
+binpkgs.sillylizard.dev                  binpkgs_http
+cockpit.sillylizard.dev                  cockpit
+crafty.sillylizard.dev                   crafty
+dawarich.sillylizard.dev                 dawarich_http
+glance.sillylizard.dev                   glance_http
+grafana.sillylizard.dev                  grafana_http
+haproxy.sillylizard.dev                  haproxy_http
+home-assistant.sillylizard.dev           home-assistant
+immich.sillylizard.dev                   immich
+jellyfin.sillylizard.dev                 jellyfin
+maptiles.sillylizard.dev                 maptile_cache_http
+navidrome.sillylizard.dev                navidrome_http
+nextcloud.sillylizard.dev                nextcloud_http
+peanut.sillylizard.dev                   peanut
+scrutiny.sillylizard.dev                 scrutiny
+searxng.sillylizard.dev                  searxng_http
+speedtest-tracker.sillylizard.dev        speedtest-tracker_http
+autoconfig.sillylizard.dev               stalwart_http
+autodiscover.sillylizard.dev             stalwart_http
+mail.sillylizard.dev                     stalwart_http
+mta-sts.sillylizard.dev                  stalwart_http
+ua-auto-config.sillylizard.dev           stalwart_http
+syncthing.sillylizard.dev                syncthing_http
+traccar-owntracks-proxy.sillylizard.dev  traccar_owntracks_proxy_http
+tubearchivist.sillylizard.dev            tubearchivist_http
+unifi.sillylizard.dev                    unifi
+vaultwarden.sillylizard.dev              vaultwarden
+whatsupdocker.sillylizard.dev            whatsupdocker
+znc.sillylizard.dev                      znc_http
