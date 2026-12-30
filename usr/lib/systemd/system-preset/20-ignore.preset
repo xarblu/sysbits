@@ -1,0 +1,5 @@
+# ignored system unit presets
+
+# service instances that are system specific
+ignore bcachefs-scrub@.timer
+ignore btrfs-scrub@.timer

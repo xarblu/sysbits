@@ -415,7 +415,8 @@ endif
 
 	# units with install target, as preset
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system-preset \
-		usr/lib/systemd/system-preset/10-base.preset
+		usr/lib/systemd/system-preset/10-base.preset \
+		usr/lib/systemd/system-preset/20-ignore.preset
 
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/user-preset \
 		usr/lib/systemd/user-preset/10-base.preset \
