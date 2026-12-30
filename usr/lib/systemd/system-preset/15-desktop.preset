@@ -3,6 +3,13 @@
 # plasmalogin is display-manager
 enable plasmalogin.service
 
+# for pipewire
+enable rtkit-daemon.service
+
+# cachyos-settings
+enable pci-latency.service
+
 # misc
 enable bluetooth.service
 enable cups.socket
+enable libvirtd.socket

@@ -26,9 +26,13 @@ enable smartmontools-update-drivedb.timer
 enable tuned-ppd.service
 enable tuned.service
 
+# systemd
+enable systemd-oomd.service
+
 # misc
 enable firewalld.service
 enable man-db.timer
+enable podman.socket
 enable scx.service
 enable sshd.service
 enable steve.service
