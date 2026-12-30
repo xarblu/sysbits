@@ -1,3 +1,37 @@
 # server system unit presets
 
+# nfs
+enable nfs-server.service
+enable rpcbind.service
+
+# samba
+enable nmb.service
+enable smb.service
+
+# network
+enable ddclient.service
+enable fail2ban.service
+enable haproxy-crt-store-dumper.timer
+enable haproxy.service
+enable inadyn.service
+enable iperf3.service
+
+# system maintenance
+enable borgmatic.timer
+enable logrotate.timer
 enable podman-auto-update.timer
+
+# nut
+enable nut-driver-enumerator.service
+enable nut-driver.target
+enable nut-monitor.service
+enable nut-server.service
+enable nut.target
+
+# metrics
+enable prometheus-podman-exporter.service
+
+# misc
+enable cockpit.socket
+enable traccar-owntracks-proxy.service
+enable xfs_scrub_all.timer
