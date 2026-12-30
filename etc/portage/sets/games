@@ -22,7 +22,6 @@ games-emulation/snes9x
 games-util/antimicrox
 games-util/evdevhook2
 games-util/game-device-udev-rules
-games-util/joycond
 
 # Tools
 games-util/mangohud
