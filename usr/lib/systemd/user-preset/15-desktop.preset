@@ -1,2 +1,16 @@
 # desktop user unit presets
 
+# terminal preload
+enable app-com.mitchellh.ghostty.service
+enable foot-server.socket
+
+# pipewire
+enable pipewire-pulse.socket
+enable pipewire.socket
+enable wireplumber.service
+
+# misc
+enable gamemoded.service
+enable podman.socket
+enable portpresence.service
+enable syncthing.service

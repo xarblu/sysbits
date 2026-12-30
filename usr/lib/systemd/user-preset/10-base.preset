@@ -2,3 +2,6 @@
 
 # dbus-broker is dbus
 enable dbus-broker.service
+
+# misc
+enable pueued.service
