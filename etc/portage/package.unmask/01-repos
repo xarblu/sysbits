@@ -15,3 +15,15 @@ dev-util/beekeeper-studio::src_prepare-overlay
 media-libs/vapoursynth::vapoursynth
 media-libs/zimg::vapoursynth
 media-plugins/vapoursynth-ffmpegsource::vapoursynth
+
+acct-group/cockpit-ws::inode64-overlay
+acct-group/cockpit-wsinstance::inode64-overlay
+acct-group/pcp::inode64-overlay
+acct-user/cockpit-ws::inode64-overlay
+acct-user/cockpit-wsinstance::inode64-overlay
+acct-user/pcp::inode64-overlay
+app-admin/cockpit-podman::inode64-overlay
+app-admin/cockpit-sensors::inode64-overlay
+app-admin/cockpit::inode64-overlay
+app-crypt/sscg::inode64-overlay
+app-metrics/pcp::inode64-overlay

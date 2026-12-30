@@ -9,7 +9,6 @@
 
 */*::CachyOS-kernels
 */*::gentoo-zh
+*/*::inode64-overlay
 */*::src_prepare-overlay
 */*::vapoursynth
-
-dev-lang/python::inode64-overlay
