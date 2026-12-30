@@ -16,3 +16,7 @@ sys-auth/google-authenticator
 
 # backups
 app-backup/borgmatic
+
+# cockpit
+app-admin/cockpit
+app-admin/cockpit-podman
