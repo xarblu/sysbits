@@ -13,3 +13,6 @@ enable bootvine.service
 
 # dbus-broker is dbus
 enable dbus-broker.service
+
+# misc
+enable firewalld.service

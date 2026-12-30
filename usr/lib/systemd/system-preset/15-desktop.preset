@@ -2,3 +2,6 @@
 
 # plasmalogin is display-manager
 enable plasmalogin.service
+
+# misc
+enable bluetooth.service
