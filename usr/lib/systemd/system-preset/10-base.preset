@@ -22,3 +22,4 @@ disable getty@.service
 enable firewalld.service
 enable tuned.service
 enable tuned-ppd.service
+enable scx.service
