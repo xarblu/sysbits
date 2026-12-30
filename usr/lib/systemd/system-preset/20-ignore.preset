@@ -3,3 +3,4 @@
 # service instances that are system specific
 ignore bcachefs-scrub@.timer
 ignore btrfs-scrub@.timer
+ignore nut-driver@.service
