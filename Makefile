@@ -427,6 +427,9 @@ ifeq ($(DESKTOP),yes)
 
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system-preset \
 		usr/lib/systemd/system-preset/15-desktop.preset
+
+	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/user-preset \
+		usr/lib/systemd/user-preset/15-desktop.preset
 endif
 
 ifeq ($(SERVER),yes)
@@ -435,6 +438,9 @@ ifeq ($(SERVER),yes)
 
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system-preset \
 		usr/lib/systemd/system-preset/15-server.preset
+
+	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/user-preset \
+		usr/lib/systemd/user-preset/15-server.preset
 endif
 
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system.conf.d \
