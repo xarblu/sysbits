@@ -14,5 +14,9 @@ enable bootvine.service
 # dbus-broker is dbus
 enable dbus-broker.service
 
+# kmscon replaces getty
+enable kmsconvt@.service
+disable getty@.service
+
 # misc
 enable firewalld.service

@@ -148,7 +148,6 @@ media-video/ffmpeg
 app-admin/ananicy-cpp
 app-admin/haskell-updater
 sys-apps/flatpak
-sys-apps/kmscon
 sys-auth/rtkit
 sys-kernel/cachyos-settings
 

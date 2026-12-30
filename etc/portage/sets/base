@@ -94,6 +94,7 @@ sys-kernel/scx
 sys-apps/bootvine
 sys-apps/dbus-broker
 sys-apps/fwupd
+sys-apps/kmscon
 sys-apps/tuned
 sys-apps/zram-generator
 
