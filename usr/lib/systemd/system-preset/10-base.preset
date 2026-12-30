@@ -20,3 +20,5 @@ disable getty@.service
 
 # misc
 enable firewalld.service
+enable tuned.service
+enable tuned-ppd.service
