@@ -385,7 +385,8 @@ endif
 		usr/bin/gentoo-os-age \
 		usr/bin/haproxy-crt-store-dumper \
 		usr/bin/multi-pycargoebuild \
-		usr/bin/oldrebuild
+		usr/bin/oldrebuild \
+		usr/bin/systemd-unit-preset-diff
 
 ifeq ($(DESKTOP),yes)
 	install -Dm755 -t $(DESTDIR)/usr/lib/NetworkManager/conf.d \

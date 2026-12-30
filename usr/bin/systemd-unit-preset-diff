@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+
+# find difference between current enablement state
+# and configured presets
+
+function help-msg() {
+    printf 'usage: %s [--system|--user] [-h|--help]\n' "${BASH_SOURCE[0]##*/}"
+}
+
+function main() {
+    local scope="--system"
+    local arg
+    local list line
+    local unit state preset
+
+    local re_list_unit_files='^([^[:space:]]+)[[:space:]]+([^[:space:]]+)[[:space:]]+([^[:space:]]+)$'
+
+    for arg; do
+        case "${arg}" in
+            "--user"|"--system") scope="${arg}" ;;
+            "-h"|"--help") help-msg; return 0 ;;
+            *) help-msg; return 1 ;;
+        esac
+    done
+
+    mapfile -t list < <(systemctl "${scope}" list-unit-files --no-legend --no-pager)
+
+    for line in "${list[@]}"; do
+        if [[ "${line}" =~ ${re_list_unit_files} ]]; then
+            unit="${BASH_REMATCH[1]}"
+            state="${BASH_REMATCH[2]}"
+            preset="${BASH_REMATCH[3]}"
+
+            case "${state}" in
+                "enabled"|"disabled") ;;
+                *) continue ;;
+            esac
+
+            if [[ "${state}" != "${preset}" ]]; then
+                printf '%s state=%s preset=%s\n' "${unit}" "${state}" "${preset}"
+            fi
+        fi
+    done
+}
+
+main "${@}"
