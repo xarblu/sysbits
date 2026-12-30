@@ -5,3 +5,4 @@ enable plasmalogin.service
 
 # misc
 enable bluetooth.service
+enable cups.socket

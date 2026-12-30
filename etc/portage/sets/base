@@ -69,6 +69,7 @@ net-misc/socat
 media-video/libva-utils
 sys-apps/inxi
 sys-apps/pciutils
+sys-apps/smartmontools
 sys-apps/usbutils
 sys-power/cpupower
 sys-process/bottom

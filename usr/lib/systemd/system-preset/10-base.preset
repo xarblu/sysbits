@@ -18,8 +18,18 @@ enable dbus-broker.service
 enable kmsconvt@.service
 disable getty@.service
 
+# smartmontools
+enable smartd.service
+enable smartmontools-update-drivedb.timer
+
+# tuned
+enable tuned-ppd.service
+enable tuned.service
+
 # misc
 enable firewalld.service
-enable tuned.service
-enable tuned-ppd.service
+enable man-db.timer
 enable scx.service
+enable sshd.service
+enable steve.service
+enable vnstatd.service
