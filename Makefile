@@ -412,6 +412,10 @@ endif
 	ln -sf -t $(DESTDIR)/usr/lib/systemd/system/local-fs.target.wants \
 		../var-tmp-portage.mount
 
+	# units with install target, as preset
+	install -d $(DESTDIR)/usr/lib/systemd/system-preset \
+		usr/lib/systemd/system-preset/10-base.preset
+
 	# units with install target, absolute symlink in /etc
 	install -d $(DESTDIR)/etc/systemd/system/sysinit.target.wants
 	ln -sf -t $(DESTDIR)/etc/systemd/system/sysinit.target.wants \
@@ -438,6 +442,9 @@ ifeq ($(DESKTOP),yes)
 	install -d $(DESTDIR)/etc/systemd/system
 	ln -sf /usr/lib/systemd/system/plasmalogin.service \
 		$(DESTDIR)/etc/systemd/system/display-manager.service
+
+	install -d $(DESTDIR)/usr/lib/systemd/system-preset \
+		usr/lib/systemd/system-preset/15-desktop.preset
 endif
 
 ifeq ($(SERVER),yes)
@@ -447,6 +454,9 @@ ifeq ($(SERVER),yes)
 	install -d $(DESTDIR)/etc/systemd/system/timers.target.wants
 	ln -sf -t $(DESTDIR)/etc/systemd/system/timers.target.wants \
 		/usr/lib/systemd/system/podman-auto-update.timer
+
+	install -d $(DESTDIR)/usr/lib/systemd/system-preset \
+		usr/lib/systemd/system-preset/15-server.preset
 endif
 
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system.conf.d \

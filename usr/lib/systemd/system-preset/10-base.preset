@@ -1,0 +1,8 @@
+# base system unit presets
+
+# NetworkManager replaces systemd-networkd
+enable NetworkManager-dispatcher.service
+enable NetworkManager-wait-online.service
+enable NetworkManager.service
+disable systemd-networkd-wait-online.service
+disable systemd-networkd.service
