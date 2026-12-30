@@ -30,9 +30,6 @@ enable tuned.service
 enable systemd-oomd.service
 enable systemd-oomd.socket
 
-# system specific so ignore
-ignore bcachefs-scrub@.timer
-
 # misc
 enable firewalld.service
 enable man-db.timer
