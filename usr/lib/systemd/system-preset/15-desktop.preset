@@ -1,6 +1,6 @@
 # desktop system unit presets
 
-# plasmalogin is display-manager
+# plasmalogin is our display-manager
 enable plasmalogin.service
 
 # for pipewire

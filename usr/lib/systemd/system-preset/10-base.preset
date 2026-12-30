@@ -11,7 +11,7 @@ disable systemd-networkd.service
 enable bootvine-shutdown.service
 enable bootvine.service
 
-# dbus-broker is dbus
+# dbus-broker replaces dbus
 enable dbus-broker.service
 
 # kmscon replaces getty

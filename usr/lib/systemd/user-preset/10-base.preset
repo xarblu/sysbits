@@ -1,4 +1,4 @@
 # base user unit presets
 
-# dbus-broker is dbus
+# dbus-broker replaces dbus
 enable dbus-broker.service
