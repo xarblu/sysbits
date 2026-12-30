@@ -28,6 +28,7 @@ enable tuned.service
 
 # systemd
 enable systemd-oomd.service
+enable systemd-oomd.socket
 
 # system specific so ignore
 ignore bcachefs-scrub@.timer
