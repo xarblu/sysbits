@@ -76,6 +76,7 @@ sys-process/btop
 sys-process/htop
 sys-process/iotop
 sys-process/lsof
+sys-process/metropolis
 sys-process/nvtop
 x11-themes/catppuccin-btop
 
