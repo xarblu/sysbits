@@ -376,6 +376,10 @@ ifeq ($(STEAMDECK_EXTRA),yes)
 		etc/pam.d/sddm
 endif
 
+	# systemd-resolved stub
+	ln -sf /run/systemd/resolve/stub-resolv.conf \
+		$(DESTDIR)/etc/resolv.conf
+
 	install -Dm644 -t $(DESTDIR)/etc/sudoers.d \
 		etc/sudoers.d/00-defaults
 
