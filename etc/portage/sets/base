@@ -92,6 +92,7 @@ sys-kernel/linux-firmware
 sys-kernel/scx
 
 # System tools/services
+app-containers/podman
 sys-apps/bootvine
 sys-apps/dbus-broker
 sys-apps/fwupd
