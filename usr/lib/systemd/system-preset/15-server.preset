@@ -15,6 +15,7 @@ enable haproxy-crt-store-dumper.timer
 enable haproxy.service
 enable inadyn.service
 enable iperf3.service
+enable nginx.service
 
 # system maintenance
 enable borgmatic.timer
@@ -29,7 +30,13 @@ enable nut-server.service
 enable nut.target
 
 # metrics
+enable node_exporter.socket
+enable pmlogger.service
 enable prometheus-podman-exporter.service
+
+# podman
+enable netavark-dhcp-proxy.socket
+enable netavark-firewalld-reload.service
 
 # misc
 enable cockpit.socket
