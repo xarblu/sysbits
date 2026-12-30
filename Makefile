@@ -417,7 +417,8 @@ endif
 		usr/lib/systemd/system-preset/10-base.preset
 
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/user-preset \
-		usr/lib/systemd/user-preset/10-base.preset
+		usr/lib/systemd/user-preset/10-base.preset \
+		usr/lib/systemd/user-preset/99-default.preset
 
 ifeq ($(DESKTOP),yes)
 	# plasma-login-manager default

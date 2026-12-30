@@ -1,0 +1,4 @@
+# same "default disabled" policy as Gentoo's
+# system-preset but for user units
+
+disable *
