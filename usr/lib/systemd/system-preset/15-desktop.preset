@@ -1,1 +1,4 @@
 # desktop system unit presets
+
+# plasmalogin is display-manager
+enable display-manager.service

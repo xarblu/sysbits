@@ -439,10 +439,6 @@ ifeq ($(DESKTOP),yes)
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system/plasmalogin.service.d \
 		usr/lib/systemd/system/plasmalogin.service.d/10-kmscon.conf
 
-	install -d $(DESTDIR)/etc/systemd/system
-	ln -sf /usr/lib/systemd/system/plasmalogin.service \
-		$(DESTDIR)/etc/systemd/system/display-manager.service
-
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system-preset \
 		usr/lib/systemd/system-preset/15-desktop.preset
 endif
