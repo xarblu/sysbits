@@ -1,1 +1,3 @@
 # server system unit presets
+
+enable podman-auto-update.timer

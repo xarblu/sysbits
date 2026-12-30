@@ -6,3 +6,10 @@ enable NetworkManager-wait-online.service
 enable NetworkManager.service
 disable systemd-networkd-wait-online.service
 disable systemd-networkd.service
+
+# bootvine
+enable bootvine-shutdown.service
+enable bootvine.service
+
+# dbus-broker is dbus
+enable dbus-broker.service
