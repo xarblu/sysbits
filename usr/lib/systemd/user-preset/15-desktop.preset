@@ -13,4 +13,5 @@ enable wireplumber.service
 enable gamemoded.service
 enable podman.socket
 enable portpresence.service
+enable pueued.service
 enable syncthing.service

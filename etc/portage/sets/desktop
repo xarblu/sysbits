@@ -23,6 +23,7 @@ x11-themes/catppuccin-cursors
 x11-themes/catppuccin-kde
 
 ## Terminal/Shell
+app-misc/pueue
 gui-terms/foot
 gui-terms/ghostty
 
