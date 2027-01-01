@@ -2,7 +2,7 @@
 Description=Authentik LDAP Outpost
 After=authentik-server.service
 Requires=authentik-server.service
-RequiresMountsFor=/var/lib/authentik
+RequiresMountsFor=/mnt/data /var/lib/authentik
 
 [Container]
 Image=ghcr.io/goauthentik/ldap:2026.11.1

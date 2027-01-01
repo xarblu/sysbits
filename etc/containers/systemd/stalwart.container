@@ -1,6 +1,6 @@
 [Unit]
 Description=Stalwart Server
-RequiresMountsFor=/var/lib/stalwart
+RequiresMountsFor=/mnt/data /var/lib/stalwart
 
 [Container]
 Image=ghcr.io/stalwartlabs/stalwart:v1.4.0

@@ -1,6 +1,6 @@
 [Unit]
 Description=Dawarich Redis
-RequiresMountsFor=/var/lib/dawarich
+RequiresMountsFor=/mnt/data /var/lib/dawarich
 
 [Container]
 Image=docker.io/library/redis:8.12.2

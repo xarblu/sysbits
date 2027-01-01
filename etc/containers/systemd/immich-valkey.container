@@ -1,6 +1,6 @@
 [Unit]
 Description=Immich Valkey
-RequiresMountsFor=/var/lib/immich
+RequiresMountsFor=/mnt/data /var/lib/immich
 
 [Container]
 Image=docker.io/valkey/valkey:8.1.13

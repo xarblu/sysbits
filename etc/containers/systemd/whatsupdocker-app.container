@@ -2,7 +2,7 @@
 Description=Whats Up Docker
 After=whatsupdocker-podman-socket-proxy.service
 Requires=whatsupdocker-podman-socket-proxy.service
-RequiresMountsFor=/var/lib/wud
+RequiresMountsFor=/mnt/data /var/lib/wud
 
 [Container]
 Image=ghcr.io/getwud/wud:9.12.0

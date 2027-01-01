@@ -2,7 +2,7 @@
 Description=Glance Dashboard App
 After=glance-podman-socket-proxy.service
 Wants=glance-podman-socket-proxy.service
-RequiresMountsFor=/var/lib/glance
+RequiresMountsFor=/mnt/data /var/lib/glance
 
 [Container]
 Image=docker.io/glanceapp/glance:v0.8.9

@@ -1,6 +1,6 @@
 [Unit]
 Description=Minecraft Server Manager
-RequiresMountsFor=/var/lib/crafty
+RequiresMountsFor=/mnt/data /var/lib/crafty
 
 [Container]
 Image=docker.io/arcadiatechnology/crafty-4:4.11.2

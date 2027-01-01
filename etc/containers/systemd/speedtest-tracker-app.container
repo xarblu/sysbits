@@ -1,6 +1,6 @@
 [Unit]
 Description=Speedtest Tracker App
-RequiresMountsFor=/var/lib/speedtest-tracker
+RequiresMountsFor=/mnt/data /var/lib/speedtest-tracker
 
 [Container]
 Image=ghcr.io/linuxserver/speedtest-tracker:1.17.0

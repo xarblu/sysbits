@@ -1,6 +1,6 @@
 [Unit]
 Description=Speedtest Tracker Apprise
-RequiresMountsFor=/var/lib/speedtest-tracker
+RequiresMountsFor=/mnt/data /var/lib/speedtest-tracker
 
 [Container]
 Image=ghcr.io/caronc/apprise:v1.5.4

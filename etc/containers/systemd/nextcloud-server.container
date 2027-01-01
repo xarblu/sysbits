@@ -2,7 +2,7 @@
 Description=Nextcloud Server
 After=nextcloud-valkey.service nextcloud-database.service
 Requires=nextcloud-valkey.service nextcloud-database.service
-RequiresMountsFor=/var/lib/nextcloud-container
+RequiresMountsFor=/mnt/data /var/lib/nextcloud-container
 
 Wants=nextcloud-background.timer
 

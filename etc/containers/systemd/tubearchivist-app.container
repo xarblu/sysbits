@@ -3,7 +3,7 @@ Description=Tube Archivist Server
 After=tubearchivist-redis.service tubearchivist-elasticsearch.service tubearchivist-pot-provider.service
 Requires=tubearchivist-redis.service tubearchivist-elasticsearch.service
 Wants=tubearchivist-pot-provider.service
-RequiresMountsFor=/var/lib/tubearchivist
+RequiresMountsFor=/mnt/data /var/lib/tubearchivist
 
 [Container]
 # go unstable if yt-dlp can't beat new yt challenges

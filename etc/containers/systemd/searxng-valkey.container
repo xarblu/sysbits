@@ -1,6 +1,6 @@
 [Unit]
 Description=SearXNG Valkey
-RequiresMountsFor=/var/lib/searxng
+RequiresMountsFor=/mnt/data /var/lib/searxng
 
 [Container]
 Image=docker.io/valkey/valkey:9.2.2

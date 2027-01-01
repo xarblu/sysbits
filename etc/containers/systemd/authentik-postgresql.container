@@ -1,6 +1,6 @@
 [Unit]
 Description=Authentik PostgreSQL
-RequiresMountsFor=/var/lib/authentik
+RequiresMountsFor=/mnt/data /var/lib/authentik
 
 [Container]
 Image=docker.io/library/postgres:17.12

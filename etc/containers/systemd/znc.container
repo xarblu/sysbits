@@ -1,6 +1,6 @@
 [Unit]
 Description=ZNC IRC Bouncer
-RequiresMountsFor=/var/lib/znc
+RequiresMountsFor=/mnt/data /var/lib/znc
 
 [Container]
 Image=docker.io/library/znc:1.10.3

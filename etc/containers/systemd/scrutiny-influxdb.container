@@ -1,6 +1,6 @@
 [Unit]
 Description=Scrutiny InfluxDB
-RequiresMountsFor=/var/lib/scrutiny
+RequiresMountsFor=/mnt/data /var/lib/scrutiny
 
 [Container]
 Image=docker.io/influxdb:2.10.3

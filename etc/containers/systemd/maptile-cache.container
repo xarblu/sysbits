@@ -1,6 +1,6 @@
 [Unit]
 Description=Maptile Cache
-RequiresMountsFor=/var/lib/maptile-cache
+RequiresMountsFor=/mnt/data /var/lib/maptile-cache
 
 [Container]
 Image=docker.io/library/nginx:1.31.11

@@ -1,6 +1,6 @@
 [Unit]
 Description=Home Assistant
-RequiresMountsFor=/var/lib/home-assistant
+RequiresMountsFor=/mnt/data /var/lib/home-assistant
 
 [Container]
 Image=ghcr.io/home-assistant/home-assistant:2026.12.4

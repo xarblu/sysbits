@@ -1,6 +1,6 @@
 [Unit]
 Description=Vaultwarden Server
-RequiresMountsFor=/var/lib/vaultwarden
+RequiresMountsFor=/mnt/data /var/lib/vaultwarden
 
 [Container]
 Image=docker.io/vaultwarden/server:1.38.0-alpine

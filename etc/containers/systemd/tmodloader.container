@@ -1,6 +1,6 @@
 [Unit]
 Description=tModLoader Server
-RequiresMountsFor=/var/lib/tmodloader
+RequiresMountsFor=/mnt/data /var/lib/tmodloader
 
 [Container]
 Image=tmodloader.build

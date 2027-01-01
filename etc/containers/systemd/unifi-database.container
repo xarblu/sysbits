@@ -1,6 +1,6 @@
 [Unit]
 Description=UniFi Network MongoDB
-RequiresMountsFor=/var/lib/unifi-container
+RequiresMountsFor=/mnt/data /var/lib/unifi-container
 
 [Container]
 Image=docker.io/library/mongo:8.3.18

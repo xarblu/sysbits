@@ -1,6 +1,6 @@
 [Unit]
 Description=Jellyfin Media Server
-RequiresMountsFor=/var/lib/jellyfin /var/media /var/lib/tubearchivist
+RequiresMountsFor=/mnt/data /var/lib/jellyfin /var/media /var/lib/tubearchivist
 
 [Container]
 Image=docker.io/jellyfin/jellyfin:12.4
