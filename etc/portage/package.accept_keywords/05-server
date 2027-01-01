@@ -27,7 +27,7 @@ app-metrics/prometheus-podman-exporter ~amd64
 net-misc/passt ~amd64
 
 # Kernel
-sys-fs/bcachefs-tools ~amd64
+sys-fs/bcachefs-tools **
 sys-kernel/cachyos-kernel ~amd64
 sys-kernel/gentoo-kernel ~amd64
 sys-kernel/gentoo-kernel-bin ~amd64
