@@ -1,5 +1,6 @@
 [Unit]
 Description=tModLoader Image Build
+RequiresMountsFor=/var/lib/containers
 
 [Build]
 ImageTag=localhost/tmodloader
