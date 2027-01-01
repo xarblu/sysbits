@@ -96,6 +96,7 @@ app-containers/podman
 sys-apps/bootvine
 sys-apps/dbus-broker
 sys-apps/fwupd
+sys-apps/hdparm
 sys-apps/kmscon
 sys-apps/tuned
 sys-apps/zram-generator
