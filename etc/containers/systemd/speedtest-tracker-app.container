@@ -1,10 +1,10 @@
 [Unit]
-RequiresMountsFor=/var/lib/containers
 Description=Speedtest Tracker App
+RequiresMountsFor=/var/lib/containers
 RequiresMountsFor=/var/lib/speedtest-tracker
 
 [Container]
-Image=ghcr.io/linuxserver/speedtest-tracker:1.17.0
+Image=ghcr.io/linuxserver/speedtest-tracker:1.19.0
 AutoUpdate=registry
 
 Label='wud.tag.include=^\\d+\\.\\d+\\.\\d+$$'
