@@ -1,4 +1,5 @@
 [Unit]
+RequiresMountsFor=/var/lib/containers
 Description=Dawarich App
 After=dawarich-database.service dawarich-redis.service
 Requires=dawarich-database.service dawarich-redis.service

@@ -1,4 +1,5 @@
 [Unit]
+RequiresMountsFor=/var/lib/containers
 Description=Tube Archivist Server
 After=tubearchivist-redis.service tubearchivist-elasticsearch.service tubearchivist-pot-provider.service
 Requires=tubearchivist-redis.service tubearchivist-elasticsearch.service

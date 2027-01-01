@@ -1,4 +1,5 @@
 [Unit]
+RequiresMountsFor=/var/lib/containers
 Description=Minecraft Server Manager
 RequiresMountsFor=/mnt/data /var/lib/crafty
 

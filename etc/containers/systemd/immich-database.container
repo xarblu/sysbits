@@ -1,4 +1,5 @@
 [Unit]
+RequiresMountsFor=/var/lib/containers
 Description=Immich PostgreSQL
 RequiresMountsFor=/mnt/data /var/lib/immich
 

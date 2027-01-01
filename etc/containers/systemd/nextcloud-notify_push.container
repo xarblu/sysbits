@@ -1,4 +1,5 @@
 [Unit]
+RequiresMountsFor=/var/lib/containers
 Description=Nextcloud push daemon
 After=nextcloud-server.service nextcloud-valkey.service nextcloud-database.service
 Requires=nextcloud-server.service nextcloud-valkey.service nextcloud-database.service

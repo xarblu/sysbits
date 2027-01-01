@@ -1,4 +1,5 @@
 [Unit]
+RequiresMountsFor=/var/lib/containers
 Description=Podman Socket Proxy for Whats Up Docker
 After=podman.socket
 Requires=podman.socket

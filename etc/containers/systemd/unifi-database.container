@@ -1,4 +1,5 @@
 [Unit]
+RequiresMountsFor=/var/lib/containers
 Description=UniFi Network MongoDB
 RequiresMountsFor=/mnt/data /var/lib/unifi-container
 

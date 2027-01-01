@@ -1,4 +1,5 @@
 [Unit]
+RequiresMountsFor=/var/lib/containers
 Description=SearXNG Anubis
 RequiresMountsFor=/mnt/data /var/lib/searxng
 

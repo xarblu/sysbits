@@ -1,4 +1,5 @@
 [Unit]
+RequiresMountsFor=/var/lib/containers
 Description=Scrutiny 
 After=scrutiny-influxdb.service
 Requires=scrutiny-influxdb.service

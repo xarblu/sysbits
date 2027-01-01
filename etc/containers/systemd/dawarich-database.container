@@ -1,4 +1,5 @@
 [Unit]
+RequiresMountsFor=/var/lib/containers
 Description=Dawarich Database
 RequiresMountsFor=/mnt/data /var/lib/dawarich
 
