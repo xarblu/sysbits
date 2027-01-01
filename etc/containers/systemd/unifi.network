@@ -1,2 +1,5 @@
+[Unit]
+RequiresMountsFor=/var/lib/containers
+
 [Network]
 IPv6=true
