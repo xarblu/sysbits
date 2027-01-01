@@ -439,8 +439,14 @@ ifeq ($(DESKTOP),yes)
 endif
 
 ifeq ($(SERVER),yes)
+	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system/podman-auto-update.service.d \
+		usr/lib/systemd/system/podman-auto-update.service.d/order-with-mounts.conf
+
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system/podman-auto-update.timer.d \
 		usr/lib/systemd/system/podman-auto-update.timer.d/20-schedule.conf
+
+	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system/podman.socket.d \
+		usr/lib/systemd/system/podman.socket.d/order-with-mounts.conf
 
 	install -Dm644 -t $(DESTDIR)/usr/lib/systemd/system-preset \
 		usr/lib/systemd/system-preset/15-server.preset
