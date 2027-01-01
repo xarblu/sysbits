@@ -1,7 +1,7 @@
 [Unit]
 RequiresMountsFor=/var/lib/containers
 Description=Immich Machine Learning
-RequiresMountsFor=/mnt/data /var/lib/immich
+RequiresMountsFor=/var/lib/immich
 
 [Container]
 Image=ghcr.io/immich-app/immich-machine-learning:v4.0.1-openvino

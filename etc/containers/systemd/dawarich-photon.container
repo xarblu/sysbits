@@ -1,7 +1,7 @@
 [Unit]
 RequiresMountsFor=/var/lib/containers
 Description=Dawarich Photon
-RequiresMountsFor=/mnt/data /var/lib/dawarich
+RequiresMountsFor=/var/lib/dawarich
 
 [Container]
 Image=docker.io/rtuszik/photon-docker:2.5.0

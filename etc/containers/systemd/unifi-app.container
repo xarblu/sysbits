@@ -3,7 +3,7 @@ RequiresMountsFor=/var/lib/containers
 Description=UniFi Network Application
 After=unifi-database.service
 Requires=unifi-database.service
-RequiresMountsFor=/mnt/data /var/lib/unifi-container
+RequiresMountsFor=/var/lib/unifi-container
 
 [Container]
 Image=quay.io/linuxserver.io/unifi-network-application:10.6.111

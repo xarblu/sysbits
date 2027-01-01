@@ -1,7 +1,7 @@
 [Unit]
 RequiresMountsFor=/var/lib/containers
 Description=Nextcloud PostgreSQL
-RequiresMountsFor=/mnt/data /var/lib/nextcloud-container
+RequiresMountsFor=/var/lib/nextcloud-container
 
 [Container]
 Image=docker.io/library/postgres:18.7

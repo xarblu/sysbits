@@ -1,7 +1,7 @@
 [Unit]
 RequiresMountsFor=/var/lib/containers
 Description=Navidrome Music Server
-RequiresMountsFor=/mnt/data /var/lib/navidrome /var/media
+RequiresMountsFor=/var/lib/navidrome /var/media
 
 [Container]
 Image=ghcr.io/navidrome/navidrome:0.66.0

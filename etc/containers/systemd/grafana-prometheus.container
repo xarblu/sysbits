@@ -1,7 +1,7 @@
 [Unit]
 RequiresMountsFor=/var/lib/containers
 Description=Prometheus Monitoring System
-RequiresMountsFor=/mnt/data /var/lib/grafana
+RequiresMountsFor=/var/lib/grafana
 
 [Container]
 Image=docker.io/prom/prometheus:v3.17.0

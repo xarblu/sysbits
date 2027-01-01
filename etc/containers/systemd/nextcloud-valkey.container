@@ -1,7 +1,7 @@
 [Unit]
 RequiresMountsFor=/var/lib/containers
 Description=Nextcloud Valkey
-RequiresMountsFor=/mnt/data /var/lib/nextcloud-container
+RequiresMountsFor=/var/lib/nextcloud-container
 
 [Container]
 Image=docker.io/valkey/valkey:8.1.13

@@ -1,7 +1,7 @@
 [Unit]
 RequiresMountsFor=/var/lib/containers
 Description=Dawarich Database
-RequiresMountsFor=/mnt/data /var/lib/dawarich
+RequiresMountsFor=/var/lib/dawarich
 
 [Container]
 Image=docker.io/postgis/postgis:17-3.5

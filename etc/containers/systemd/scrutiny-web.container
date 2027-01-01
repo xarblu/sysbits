@@ -3,7 +3,7 @@ RequiresMountsFor=/var/lib/containers
 Description=Scrutiny 
 After=scrutiny-influxdb.service
 Requires=scrutiny-influxdb.service
-RequiresMountsFor=/mnt/data /var/lib/scrutiny
+RequiresMountsFor=/var/lib/scrutiny
 
 [Container]
 Image=ghcr.io/analogj/scrutiny:v0.11.0-web

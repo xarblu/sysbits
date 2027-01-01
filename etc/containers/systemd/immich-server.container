@@ -4,7 +4,7 @@ Description=Immich Server
 After=immich-valkey.service immich-database.service immich-machine-learning.service
 Requires=immich-valkey.service immich-database.service
 Wants=immich-machine-learning.service
-RequiresMountsFor=/mnt/data /var/lib/immich
+RequiresMountsFor=/var/lib/immich
 
 [Container]
 Image=ghcr.io/immich-app/immich-server:v4.0.1

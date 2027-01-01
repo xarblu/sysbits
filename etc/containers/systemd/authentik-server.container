@@ -3,7 +3,7 @@ RequiresMountsFor=/var/lib/containers
 Description=Authentik Server
 After=authentik-postgresql.service
 Requires=authentik-postgresql.service
-RequiresMountsFor=/mnt/data /var/lib/authentik
+RequiresMountsFor=/var/lib/authentik
 
 [Container]
 Image=ghcr.io/goauthentik/server:2026.11.1

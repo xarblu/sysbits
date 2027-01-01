@@ -1,7 +1,7 @@
 [Unit]
 RequiresMountsFor=/var/lib/containers
 Description=Tube Archivist Redis
-RequiresMountsFor=/mnt/data /var/lib/tubearchivist
+RequiresMountsFor=/var/lib/tubearchivist
 
 [Container]
 Image=docker.io/library/redis:8.12.2

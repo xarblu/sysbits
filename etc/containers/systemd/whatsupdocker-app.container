@@ -3,7 +3,7 @@ RequiresMountsFor=/var/lib/containers
 Description=Whats Up Docker
 After=whatsupdocker-podman-socket-proxy.service
 Requires=whatsupdocker-podman-socket-proxy.service
-RequiresMountsFor=/mnt/data /var/lib/wud
+RequiresMountsFor=/var/lib/wud
 
 [Container]
 Image=ghcr.io/getwud/wud:9.12.0

@@ -1,7 +1,7 @@
 [Unit]
 RequiresMountsFor=/var/lib/containers
 Description=Tube Archivist Elasticsearch
-RequiresMountsFor=/mnt/data /var/lib/tubearchivist
+RequiresMountsFor=/var/lib/tubearchivist
 
 [Container]
 Image=docker.io/bbilly1/tubearchivist-es:9.5.5

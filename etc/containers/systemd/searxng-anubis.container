@@ -1,7 +1,7 @@
 [Unit]
 RequiresMountsFor=/var/lib/containers
 Description=SearXNG Anubis
-RequiresMountsFor=/mnt/data /var/lib/searxng
+RequiresMountsFor=/var/lib/searxng
 
 [Container]
 Image=ghcr.io/techarohq/anubis:v1.29.1

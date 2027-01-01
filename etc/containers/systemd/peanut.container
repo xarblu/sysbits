@@ -2,7 +2,7 @@
 RequiresMountsFor=/var/lib/containers
 Description=PeaNUT
 After=nut.target
-RequiresMountsFor=/mnt/data /var/lib/peanut
+RequiresMountsFor=/var/lib/peanut
 
 [Container]
 Image=docker.io/brandawg93/peanut:6.5.0

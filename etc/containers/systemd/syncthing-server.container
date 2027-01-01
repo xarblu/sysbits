@@ -1,7 +1,7 @@
 [Unit]
 RequiresMountsFor=/var/lib/containers
 Description=Syncthing Server
-RequiresMountsFor=/mnt/data /var/lib/syncthing
+RequiresMountsFor=/var/lib/syncthing
 
 [Container]
 Image=ghcr.io/syncthing/syncthing:2.2.0

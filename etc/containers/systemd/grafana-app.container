@@ -1,7 +1,7 @@
 [Unit]
 RequiresMountsFor=/var/lib/containers
 Description=Grafana Main App
-RequiresMountsFor=/mnt/data /var/lib/grafana
+RequiresMountsFor=/var/lib/grafana
 
 [Container]
 Image=docker.io/grafana/grafana-oss:13.0.2

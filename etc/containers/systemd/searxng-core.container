@@ -1,7 +1,7 @@
 [Unit]
 RequiresMountsFor=/var/lib/containers
 Description=SearXNG Core
-RequiresMountsFor=/mnt/data /var/lib/searxng
+RequiresMountsFor=/var/lib/searxng
 
 After=searxng-valkey.service
 Requires=searxng-valkey.service
